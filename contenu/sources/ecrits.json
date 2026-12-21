@@ -1,0 +1,141 @@
+{
+  "_note": "Mes écrits : textes courts à rédiger, relus par l’élève avec une grille d’auto-évaluation. Textes rédigés par Claude (20/12/2026), à faire valider par l’équipe pédagogique. La situation contient tous les faits utilisés dans l’exemple ; l’exemple ne contient aucun mot de la liste « alertes ».",
+  "items": [
+    {
+      "id": "ecrit-assp-01", "filiere": "assp", "atelier": "transmissions", "icone": "🗒️",
+      "titre": "La transmission du soir",
+      "situation": "Multi-accueil, 17 h 30. Tu as accompagné N., 22 mois. À midi, N. a mangé toute sa purée et a laissé sa viande. N. a dormi de 13 h à 14 h 45. À 16 h, N. a pleuré quand un autre enfant a pris son camion. Tu lui as parlé calmement et proposé un livre : N. a cessé de pleurer au bout de cinq minutes.",
+      "consigne": "Écris la transmission pour l’équipe. Elle servira à préparer ce qui sera dit à la famille de N.",
+      "amorces": ["À midi, ", "N. a dormi de ", "Vers 16 h, ", "J’ai proposé "],
+      "criteres": [
+        { "id": "faits", "question": "Ai-je écrit seulement ce que j’ai vu ou entendu ?", "aide": "Pour chaque phrase : est-ce un geste, une parole ou un fait que tu as vraiment constaté ?" },
+        { "id": "moments", "question": "Ai-je noté toutes les informations, avec leur moment ?", "aide": "Le repas, le sommeil, ce qui s’est passé à 16 h, avec l’heure ou le moment." },
+        { "id": "action", "question": "Ai-je dit ce que j’ai fait et l’effet obtenu ?", "aide": "Ton action, puis la réaction de l’enfant." },
+        { "id": "respect", "question": "Ai-je respecté N., sa famille et les autres enfants ?", "aide": "Ne critique personne, et ne parle pas des autres enfants : pas de nom, pas de détail sur eux." },
+        { "id": "clair", "question": "Mes phrases sont-elles courtes et faciles à comprendre ?", "aide": "Une idée par phrase. Lis ton texte à voix basse." }
+      ],
+      "alertes": ["capricieux", "capricieuse", "caprice", "caprices", "méchant", "méchante", "insupportable", "pénible", "colérique", "gâté", "gâtée", "enfant difficile", "enfant sage", "forcément", "comme d’habitude"],
+      "exemple": "À midi, N. a mangé toute sa purée et a laissé sa viande. N. a dormi de 13 h à 14 h 45. Vers 16 h, N. a pleuré quand un autre enfant a pris son camion. Je lui ai parlé calmement et j’ai proposé un livre. N. a cessé de pleurer au bout de cinq minutes.",
+      "aRetenir": "Une bonne transmission : des faits, un moment, ce que j’ai fait, l’effet obtenu. En stage, tu écris sur le support prévu par la structure."
+    },
+    {
+      "id": "ecrit-assp-02", "filiere": "assp", "atelier": "observation", "icone": "👀",
+      "titre": "Observer sans juger",
+      "situation": "Crèche, salle de jeux, 10 h 15. Pendant dix minutes, tu observes L., 26 mois. L. est près de la fenêtre avec une poupée. L. regarde trois fois les enfants qui jouent à la dînette. Une professionnelle l’invite à venir. L. secoue la tête et serre la poupée. Ensuite, L. avance de quelques pas et pose une assiette sur la table.",
+      "consigne": "Rédige ton observation. Puis propose une hypothèse prudente, à vérifier avec l’équipe.",
+      "amorces": ["À 10 h 15, dans la salle de jeux, ", "J’observe que ", "Ensuite, ", "Il est possible que "],
+      "criteres": [
+        { "id": "cadre", "question": "Ai-je indiqué le lieu, l’heure et la durée ?", "aide": "Le lecteur doit savoir quand et où cela se passe." },
+        { "id": "faits", "question": "Ai-je décrit des gestes, des regards ou des paroles précis ?", "aide": "« Regarde trois fois » est plus précis que « s’intéresse »." },
+        { "id": "ordre", "question": "Ai-je raconté les faits dans l’ordre ?", "aide": "D’abord, ensuite, à la fin." },
+        { "id": "hypothese", "question": "Ai-je séparé mon hypothèse des faits, et dit comment la vérifier ?", "aide": "Utilise « il est possible que ». Dis sur quel geste tu t’appuies, et ce que l’équipe pourrait observer une autre fois." },
+        { "id": "jugement", "question": "Ai-je évité de coller une étiquette à l’enfant ?", "aide": "Décris ce que l’enfant fait, pas ce qu’il « est »." }
+      ],
+      "alertes": ["timide", "sauvage", "asocial", "asociale", "boude", "boudeur", "boudeuse", "peureux", "peureuse", "bizarre", "anormal", "anormale", "capricieux", "capricieuse", "têtu", "têtue", "forcément"],
+      "exemple": "À 10 h 15, dans la salle de jeux, j’observe L. pendant dix minutes. L. est près de la fenêtre avec une poupée et regarde trois fois les enfants à la dînette. Une professionnelle l’invite. L. secoue la tête et serre la poupée. Ensuite, L. avance de quelques pas et pose une assiette sur la table. Il est possible que L. ait besoin de temps pour rejoindre le groupe. Pour le vérifier, je propose à l’équipe d’observer comment L. rejoint le groupe lors d’un prochain temps de jeu.",
+      "aRetenir": "D’abord les faits, dans l’ordre. Ensuite une hypothèse prudente. Jamais d’étiquette."
+    },
+    {
+      "id": "ecrit-assp-03", "filiere": "assp", "atelier": "activites", "icone": "🧱",
+      "titre": "Justifier le choix d’une activité",
+      "situation": "Crèche. T., 20 mois, remplit et vide souvent des boîtes pendant les jeux, et commence à empiler deux objets. L’équipe veut soutenir la coordination de ses mains. Tu peux choisir entre de gros cubes souples, des petites perles à enfiler ou un dessin animé. Tu disposes d’un tapis, dans un coin calme.",
+      "consigne": "Choisis une activité et explique ton choix à ta tutrice ou à ton tuteur, avant de la proposer à T.",
+      "amorces": ["Je propose ", "J’ai choisi cette activité parce que ", "Pour la sécurité, ", "Pendant l’activité, j’observe "],
+      "criteres": [
+        { "id": "lien", "question": "Ai-je relié mon choix à ce que T. sait déjà faire ?", "aide": "Appuie-toi sur un fait de la situation." },
+        { "id": "objectif", "question": "Ai-je dit à quoi sert l’activité pour T. ?", "aide": "Quelle capacité veux-tu soutenir ?" },
+        { "id": "securite", "question": "Ai-je expliqué comment l’activité reste sans danger pour T. ?", "aide": "Des objets adaptés à son âge, propres, en bon état, sans petites pièces. Un espace adapté, un adulte présent." },
+        { "id": "liberte", "question": "Ai-je laissé T. libre d’explorer à son rythme ?", "aide": "On propose, on n’impose pas et on ne cherche pas la performance." },
+        { "id": "observe", "question": "Ai-je dit ce que je vais observer ?", "aide": "Un geste précis : attraper, lâcher, empiler…" }
+      ],
+      "alertes": ["obliger", "forcer", "punir", "doit réussir", "enfant en retard", "enfant anormal", "enfant nul", "enfant nulle"],
+      "exemple": "Je propose de gros cubes souples sur le tapis, dans le coin calme. J’ai choisi cette activité parce que T. remplit et vide souvent des boîtes et commence à empiler deux objets. Elle soutient la coordination de ses mains. Pour la sécurité, je vérifie avec ma tutrice que les cubes sont adaptés à son âge, propres et en bon état. J’écarte les petites perles : T. pourrait s’étouffer. Je reste à côté de T., qui explore à son rythme et peut arrêter quand il veut. J’observe comment T. attrape, pose et lâche les cubes.",
+      "aRetenir": "Justifier, c’est relier : ce que l’enfant fait déjà → l’objectif → l’activité → la sécurité."
+    },
+    {
+      "id": "ecrit-assp-04", "filiere": "assp", "atelier": "transmissions", "icone": "🚨",
+      "titre": "Après l’alerte, j’écris les faits",
+      "situation": "EHPAD, 15 h 20. Tu entres dans la chambre de M. R., 82 ans, assis au bord du lit. Il te dit : « Ma jambe ne répond plus. » Sa bouche est déviée d’un côté et il parle difficilement. À 14 h, tu l’avais vu marcher et parler sans difficulté. Tu alertes tout de suite l’infirmière, sans quitter M. R. Elle appelle aussitôt le 15 et te rejoint à 15 h 22. M. R. est conscient.",
+      "consigne": "L’alerte est donnée et l’infirmière est là. Elle te demande d’écrire ce que tu as constaté. En vrai, on alerte toujours avant d’écrire, et l’appel au 15 n’attend pas : si aucun professionnel n’est là, appelle-le toi-même.",
+      "amorces": ["À 15 h 20, ", "M. R. m’a dit : « ", "J’ai constaté que ", "À 14 h, "],
+      "criteres": [
+        { "id": "heures", "question": "Ai-je noté les heures importantes, sans en inventer ?", "aide": "L’heure où tu as vu les signes, et la dernière heure où tu l’as vu sans ces signes." },
+        { "id": "signes", "question": "Ai-je décrit les signes que j’ai vus ou entendus ?", "aide": "Tu peux citer ses paroles entre guillemets." },
+        { "id": "changement", "question": "Ai-je dit ce qui a changé par rapport à avant ?", "aide": "Compare avec son état à 14 h." },
+        { "id": "actions", "question": "Ai-je noté les actions faites et leurs heures ?", "aide": "Ton alerte, l’appel au 15, l’arrivée de l’infirmière." },
+        { "id": "role", "question": "Ai-je évité de donner un diagnostic ?", "aide": "Tu décris des signes. Si un professionnel nomme la maladie, écris qui l’a dit." }
+      ],
+      "alertes": ["je pense que", "sûrement", "certainement", "perd la tête", "sénile", "le pauvre"],
+      "exemple": "À 15 h 20, M. R. était assis au bord du lit. Il m’a dit : « Ma jambe ne répond plus. » J’ai constaté que sa bouche était déviée d’un côté et qu’il parlait difficilement. À 14 h, je l’avais vu marcher et parler sans difficulté. À 15 h 20, j’ai alerté l’infirmière sans quitter M. R. Elle a appelé le 15 aussitôt. À son arrivée à 15 h 22, M. R. était conscient.",
+      "aRetenir": "On alerte d’abord, on écrit ensuite : heures, signes, changement, actions. Pas de diagnostic."
+    },
+    {
+      "id": "ecrit-aepa-01", "filiere": "aepa", "atelier": "besoins", "icone": "🧭",
+      "titre": "Justifier sans stéréotype",
+      "situation": "Résidence autonomie. Mme D., 78 ans, vient à l’atelier mémoire mais reste près de la porte. Elle demande deux fois à quelle heure l’atelier se termine. Quand une voisine parle de jardinage, Mme D. sourit et raconte son potager pendant cinq minutes. Un collègue te dit : « À son âge, c’est normal, elle n’a plus envie de rien. »",
+      "consigne": "À partir des faits observés, propose une hypothèse sur un besoin ou une envie de Mme D. Explique sur quels faits tu t’appuies et ce que tu dois encore vérifier.",
+      "amorces": ["Je m’appuie sur ces faits : ", "Je fais l’hypothèse que ", "Il me reste à vérifier ", "Je pourrais lui proposer "],
+      "criteres": [
+        { "id": "faits", "question": "Ai-je cité au moins deux faits observés ?", "aide": "Ce que Mme D. fait ou dit, pas l’avis du collègue." },
+        { "id": "hypothese", "question": "Ai-je présenté le besoin comme une hypothèse ?", "aide": "« Je fais l’hypothèse que », « peut-être »." },
+        { "id": "verifier", "question": "Ai-je expliqué comment vérifier mon hypothèse avec Mme D. ?", "aide": "Prépare une question ouverte pour Mme D. Tu peux aussi en parler avec l’équipe." },
+        { "id": "stereotype", "question": "Ai-je évité d’expliquer son attitude par son âge ?", "aide": "Parle de Mme D., pas « des personnes âgées » en général." },
+        { "id": "choix", "question": "Ai-je laissé à Mme D. la possibilité de choisir ?", "aide": "Proposer, demander son avis, accepter un refus." }
+      ],
+      "alertes": ["à son âge", "à cet âge", "les vieux", "vieille", "comme tous les vieux", "comme toutes les personnes âgées", "forcément", "évidemment", "elle n’a plus envie de rien", "mamie"],
+      "exemple": "Je m’appuie sur ces faits : Mme D. reste près de la porte et demande deux fois l’heure de fin. Quand on parle de jardinage, elle sourit et raconte son potager. Je fais l’hypothèse qu’elle a besoin de partager ce qu’elle aime. Il me reste à vérifier pourquoi elle demande l’heure : je vais lui poser la question. Je pourrais lui proposer un temps sur le jardin, si elle le souhaite.",
+      "aRetenir": "Des faits → une hypothèse → une vérification → une proposition que la personne peut refuser."
+    },
+    {
+      "id": "ecrit-aepa-02", "filiere": "aepa", "atelier": "chain", "icone": "🎯",
+      "titre": "Écrire un objectif opérationnel",
+      "situation": "Accueil de loisirs, groupe de 12 enfants de 8 à 10 ans. Pendant les jeux, quatre enfants décident pour tout le monde et les autres parlent peu. L’objectif général de l’équipe est de favoriser la coopération. Tu prépares une séance de 45 minutes : construire une grande cabane en cartons, par équipes de quatre.",
+      "consigne": "Rédige un objectif opérationnel pour cette séance et explique comment tu verras s’il est atteint.",
+      "amorces": ["À la fin de la séance, chaque enfant sera capable de ", "Pour cela, ", "Je verrai que l’objectif est atteint si ", "Cet objectif répond au besoin de "],
+      "criteres": [
+        { "id": "verbe", "question": "Ai-je utilisé un verbe d’action que l’on peut observer ?", "aide": "Proposer, choisir, expliquer… plutôt que « comprendre »." },
+        { "id": "public", "question": "Ai-je précisé qui va réaliser l’action ?", "aide": "Dans ton objectif, ce sont les enfants qui agissent. L’animateur les aide." },
+        { "id": "cadre", "question": "Ai-je précisé les conditions ou la durée ?", "aide": "En équipe, en 45 minutes, avec quel matériel ?" },
+        { "id": "critere", "question": "Ai-je dit ce que je vais observer pour savoir si l’objectif est atteint ?", "aide": "Un résultat et un moyen de le vérifier : par exemple, noter combien d’enfants proposent une idée." },
+        { "id": "besoin", "question": "Ai-je relié l’objectif au besoin du groupe ?", "aide": "Reprends ce qui a été observé pendant les jeux." }
+      ],
+      "alertes": ["comprendre", "s’amuser", "apprécier", "passer un bon moment", "être sage", "timides", "dominants"],
+      "exemple": "À la fin de la séance de 45 minutes, chaque enfant sera capable de proposer au moins une idée à son équipe de quatre, et chaque équipe choisira ensemble une idée pour construire la cabane. Pour cela, je donne la parole à chacun : on peut proposer en parlant, en montrant ou en dessinant. Je verrai que l’objectif est atteint en notant combien d’enfants ont proposé une idée et combien d’équipes ont choisi ensemble. Cet objectif répond au besoin de coopérer, car quatre enfants décidaient pour tout le groupe.",
+      "aRetenir": "Objectif opérationnel : qui + verbe d’action observable + conditions + critère de réussite."
+    },
+    {
+      "id": "ecrit-aepa-03", "filiere": "aepa", "atelier": "evo", "icone": "🌧️",
+      "titre": "Réajuster face à l’imprévu",
+      "situation": "Accueil de loisirs, 14 h 30. Tu commences un jeu de ballon dans la cour avec 14 enfants de 7 à 9 ans. La pluie tombe et le sol devient glissant. La salle d’activités est libre, mais trop petite pour courir. Tu as des cartons, des feutres et de la musique. Deux enfants disent qu’ils sont déçus. Une collègue est avec toi.",
+      "consigne": "Explique à l’équipe ce que tu décides, pourquoi, et ce que tu gardes de ton objectif : jouer ensemble.",
+      "amorces": ["À cause de la pluie, ", "Je décide de ", "Pour garder l’objectif, ", "Aux enfants déçus, je "],
+      "criteres": [
+        { "id": "constat", "question": "Ai-je expliqué ce qui a changé ?", "aide": "Le fait nouveau et le risque qu’il crée." },
+        { "id": "securite", "question": "Ai-je mis la sécurité du groupe en premier, avec ma collègue ?", "aide": "Arrêter, rassembler, compter, rentrer ensemble, recompter à l’arrivée. Puis prévenir le responsable." },
+        { "id": "solution", "question": "Ma solution est-elle possible avec la salle et le matériel ?", "aide": "Vérifie la taille de la salle et ce que tu as." },
+        { "id": "objectif", "question": "Ai-je gardé l’objectif de départ ?", "aide": "L’activité change, l’objectif « jouer ensemble » reste." },
+        { "id": "ecoute", "question": "Ai-je tenu compte de ce que disent les enfants ?", "aide": "Écouter la déception, proposer un choix." }
+      ],
+      "alertes": ["tant pis", "pas ma faute", "se débrouiller", "ils n’ont qu’à", "n’importe quoi", "capricieux", "capricieuse"],
+      "exemple": "À cause de la pluie, le sol de la cour est glissant : les enfants risquent de tomber. J’arrête le jeu. Avec ma collègue, je rassemble les 14 enfants, je les compte et nous rentrons. À l’arrivée, nous vérifions que les 14 enfants sont là. La salle est trop petite pour courir : nous choisissons un jeu de mimes en musique, par équipes, pour garder l’objectif de jouer ensemble. Nous prévenons le responsable. Aux enfants déçus, je dis que je comprends, et je les laisse choisir la première musique.",
+      "aRetenir": "Réajuster : un fait nouveau → la sécurité → une solution possible → le même objectif."
+    },
+    {
+      "id": "ecrit-aepa-04", "filiere": "aepa", "atelier": "project", "icone": "📊",
+      "titre": "Faire le bilan d’une animation",
+      "situation": "Résidence autonomie. Tu as animé un atelier chansons de 40 minutes. Objectif : que chaque participant partage un souvenir lié à une chanson. Huit personnes étaient attendues, sept sont venues. Cinq ont raconté un souvenir. Deux ont écouté sans prendre la parole. Trois personnes ont dit que la musique était trop forte. Six ont demandé une nouvelle séance.",
+      "consigne": "Rédige le bilan : l’objectif est-il atteint ? Que changeras-tu la prochaine fois ?",
+      "amorces": ["L’objectif était que ", "J’ai constaté que ", "Un point à améliorer : ", "La prochaine fois, "],
+      "criteres": [
+        { "id": "objectif", "question": "Ai-je rappelé l’objectif de départ ?", "aide": "On évalue toujours par rapport à un objectif." },
+        { "id": "resultats", "question": "Ai-je donné des résultats précis ?", "aide": "Nombre de présents, de prises de parole, paroles entendues." },
+        { "id": "conclusion", "question": "Ai-je dit si l’objectif est atteint, en partie ou non ?", "aide": "Compare le résultat à l’objectif." },
+        { "id": "ameliorer", "question": "Ai-je cité un point positif et un point à améliorer ?", "aide": "Appuie-toi sur des faits et sur l’avis des participants, sans accuser personne." },
+        { "id": "suite", "question": "Ai-je proposé un changement concret pour la prochaine fois ?", "aide": "Qu’est-ce que tu feras autrement ?" }
+      ],
+      "alertes": ["super", "génial", "parfait", "bien passé", "nul", "nulle", "raté", "mauvaise volonté", "de leur faute"],
+      "exemple": "L’objectif était que chaque participant partage un souvenir lié à une chanson. Sept personnes sur huit sont venues, et cinq ont raconté un souvenir. Deux ont écouté sans prendre la parole. L’objectif est donc atteint en partie. Point positif : six personnes ont demandé une nouvelle séance. Point à améliorer : trois personnes ont trouvé la musique trop forte. La prochaine fois, je réglerai le son avec le groupe et je proposerai aussi un échange à deux, sans obliger personne à parler.",
+      "aRetenir": "Bilan : l’objectif → des résultats précis → atteint, en partie ou non → un changement concret."
+    }
+  ]
+}

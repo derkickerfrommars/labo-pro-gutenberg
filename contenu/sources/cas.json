@@ -1,0 +1,3464 @@
+{
+  "_note": "Cas professionnels à décisions. Première version proposée par ChatGPT (relecture 5, 21/11/2026), adaptée et vérifiée. Saisons par classe : 3 décisions en seconde, 4 en première, 4 ou 5 en terminale ; chaque décision a 3 choix dont un seul « juste ». Les indicateurs sont des compétences travaillées, jamais un état de santé ni une note de la personne. Le 22/12/2026, 8 épisodes écrits par Claude le 20/12/2026 et corrigés après la relecture ChatGPT du 21/12/2026 sont passés des brouillons aux sources (voir contenu/brouillons/relecture-chatgpt-la-releve.md). Le même jour, les 2 épisodes de terminale (saison 3, épisode 2) écrits par Claude et corrigés après la relecture ChatGPT du 22/12/2026 y sont ajoutés.",
+  "items": [
+    {
+      "id": "cas-assp-ehpad-signes-01",
+      "filiere": "assp",
+      "icone": "🫁",
+      "titre": "Mme Bernard ne va pas comme d’habitude",
+      "niveau": "seconde",
+      "lieu": "EHPAD · 8 h 10",
+      "role": "Tu es élève en stage, sous la responsabilité de l’équipe.",
+      "objectif": "Repérer un changement brutal, alerter, transmettre sans diagnostiquer, surveiller.",
+      "avertissement": "Simulation pédagogique. En situation réelle, applique le protocole de l’établissement : devant une détresse respiratoire avec confusion, l’alerte (15 ou 112) ne doit jamais être retardée.",
+      "personnage": "👵",
+      "scene": {
+        "decor": "chambre-bernard",
+        "numero": 1,
+        "heures": [
+          "8 h 10",
+          "8 h 11",
+          "8 h 13",
+          "8 h 25"
+        ],
+        "accroche": "Premier jour de stage en EHPAD. Elle répond de façon incohérente et manque d’air. Et c’est toi qui es là."
+      },
+      "partage": {
+        "gros": "Elle répond de façon incohérente et manque d’air.",
+        "bas": "Tu es en stage. Tu fais quoi ?",
+        "message": "Tu es en stage, une dame répond de façon incohérente et manque d’air. Tu fais quoi ? Joue La Relève, saison 1, épisode 1 :"
+      },
+      "indicateurs": [
+        {
+          "id": "alerte",
+          "label": "Alerte immédiate"
+        },
+        {
+          "id": "transmission",
+          "label": "Transmission utile"
+        },
+        {
+          "id": "surveillance",
+          "label": "Surveillance adaptée"
+        }
+      ],
+      "refs": {
+        "ASSP 2.2.1": "Observer la personne : conscience, respiration, douleur, état cutané, phanères, selles, urines, expectorations",
+        "ASSP 2.2.2": "Observer le comportement de la personne, repérer les signes de détresse",
+        "ASSP 2.2.4": "Évaluer le caractère urgent d’une situation, agir en conséquence face à cette situation",
+        "ASSP 3.2.1": "Recenser et prioriser les informations à transmettre",
+        "ASSP 3.2.3": "Transmettre l’information aux destinataires concernés, à l’oral ou à l’écrit"
+      },
+      "depart": "intro",
+      "noeuds": {
+        "intro": {
+          "type": "scene",
+          "titre": "Une matinée inhabituelle",
+          "texte": "Aux transmissions du matin, l’équipe t’a dit que Mme Bernard, 86 ans, aime discuter et répond avec clarté. Ce matin, elle répond de façon incohérente et semble manquer d’air. Tu es près d’elle.",
+          "suite": "d1"
+        },
+        "d1": {
+          "type": "decision",
+          "titre": "Priorité",
+          "texte": "Mme Bernard est éveillée, mais parle difficilement. Elle respire vite. D’autres professionnels sont présents dans l’établissement.",
+          "question": "Que fais-tu tout de suite ?",
+          "indice": "Une confusion brutale avec une gêne pour respirer, c’est un signal d’urgence.",
+          "aRetenir": "Confusion nouvelle + essoufflement : l’alerte ne doit pas attendre.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je reste près d’elle et je fais prévenir l’infirmière : elle respire mal.",
+              "qualite": "juste",
+              "retour": "Oui. Confusion et gêne respiratoire demandent une aide urgente. Si l’équipe ne peut pas venir tout de suite, on appelle le 15 ou le 112.",
+              "consequence": "L’infirmière arrive et appelle le 15. Elle te demande ce que tu as remarqué.",
+              "refs": [
+                "ASSP 2.2.1",
+                "ASSP 2.2.2",
+                "ASSP 2.2.4"
+              ],
+              "gain": "alerte",
+              "suite": "suite_alerte"
+            },
+            {
+              "id": "b",
+              "texte": "J’appelle une collègue pour qu’elle aille chercher l’infirmière.",
+              "qualite": "partiel",
+              "retour": "Tu alertes vite, c’est bien. Mais dis tout de suite « confuse » et « respire mal » : ce sont ces mots qui montrent l’urgence.",
+              "consequence": "L’infirmière vient aussitôt. Elle te demande de décrire les signes pour appeler le 15.",
+              "refs": [
+                "ASSP 2.2.1",
+                "ASSP 2.2.2",
+                "ASSP 2.2.4"
+              ],
+              "suite": "suite_guidee"
+            },
+            {
+              "id": "c",
+              "texte": "Je prends d’abord sa température et je la note, puis je préviens l’infirmière.",
+              "qualite": "a-revoir",
+              "retour": "On ne retarde pas l’alerte pour faire une mesure. Confusion brutale et gêne respiratoire : il faut de l’aide tout de suite.",
+              "consequence": "Une collègue voit la scène et alerte l’infirmière, qui appelle le 15. Tu participes à la transmission.",
+              "refs": [
+                "ASSP 2.2.1",
+                "ASSP 2.2.2",
+                "ASSP 2.2.4"
+              ],
+              "suite": "suite_guidee"
+            }
+          ]
+        },
+        "suite_alerte": {
+          "type": "scene",
+          "titre": "L’équipe réagit",
+          "texte": "Le médecin régulateur du 15 est en ligne. Tu peux maintenant donner des informations précises.",
+          "suite": "d2"
+        },
+        "suite_guidee": {
+          "type": "scene",
+          "titre": "Une collègue t’accompagne",
+          "texte": "L’alerte est lancée. Ta collègue te demande de dire ce que tu as observé, sans poser de diagnostic.",
+          "suite": "d2"
+        },
+        "d2": {
+          "type": "decision",
+          "titre": "Transmission",
+          "texte": "L’infirmière te demande ce que tu as observé. Mme Bernard est toujours près de toi.",
+          "question": "Que lui dis-tu en premier ?",
+          "indice": "Des faits que tout le monde peut voir, l’heure, et ce qui a changé par rapport à d’habitude.",
+          "aRetenir": "Une transmission utile : les signes, l’heure, la différence avec l’état habituel. Pas de diagnostic.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "« À 8 h 10, elle répondait de façon incohérente et respirait vite. D’habitude, elle discute normalement. »",
+              "qualite": "juste",
+              "retour": "Précis et objectif : l’heure, les signes, et le changement par rapport à d’habitude.",
+              "consequence": "L’infirmière répète ton message au médecin régulateur, mot pour mot.",
+              "refs": [
+                "ASSP 2.2.1",
+                "ASSP 3.2.1",
+                "ASSP 3.2.3"
+              ],
+              "gain": "transmission",
+              "suite": "suite_transmission"
+            },
+            {
+              "id": "b",
+              "texte": "« Mme Bernard a l’air essoufflée et ne répond pas comme d’habitude. »",
+              "qualite": "partiel",
+              "retour": "Tu signales les bons signes, mais il manque l’heure, et une description plus précise de sa respiration et de ses réponses.",
+              "consequence": "L’infirmière te pose des questions pour retrouver les signes urgents.",
+              "refs": [
+                "ASSP 3.2.1",
+                "ASSP 3.2.3"
+              ],
+              "suite": "suite_complement"
+            },
+            {
+              "id": "c",
+              "texte": "« Je pense qu’elle fait une grave maladie des poumons. »",
+              "qualite": "a-revoir",
+              "retour": "Ne pose pas de diagnostic : ce n’est pas ton rôle, et il peut être faux. Transmets ce que tu as vu ; l’évaluation revient aux professionnels de santé.",
+              "consequence": "L’infirmière reformule avec toi les signes observés et l’heure.",
+              "refs": [
+                "ASSP 3.2.1",
+                "ASSP 3.2.3"
+              ],
+              "suite": "suite_complement"
+            }
+          ]
+        },
+        "suite_transmission": {
+          "type": "scene",
+          "titre": "Les informations circulent",
+          "texte": "Les secours sont en route. Mme Bernard est consciente ; elle te regarde, inquiète.",
+          "suite": "d3"
+        },
+        "suite_complement": {
+          "type": "scene",
+          "titre": "Le message est complété",
+          "texte": "L’infirmière a les éléments qui manquaient. Les secours sont en route. Mme Bernard est consciente.",
+          "suite": "d3"
+        },
+        "d3": {
+          "type": "decision",
+          "titre": "Pendant l’attente",
+          "texte": "L’équipe applique les consignes du 15. Mme Bernard respire toujours difficilement.",
+          "question": "Que fais-tu, dans ton rôle ?",
+          "indice": "Rassurer et surveiller comptent. Tout changement se signale aussitôt.",
+          "aRetenir": "Rester près de la personne, la rassurer, surveiller sa respiration et sa conscience, signaler tout changement, suivre les consignes des secours.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je la rassure et je surveille sa respiration et sa conscience.",
+              "qualite": "juste",
+              "retour": "Exact. L’équipe l’installe assise si elle le supporte. Si elle perd connaissance ou ne respire plus normalement, tu alertes aussitôt et tu appliques les gestes de secours appris.",
+              "consequence": "À leur arrivée, les secours te demandent depuis quand elle est ainsi : tu sais répondre.",
+              "refs": [
+                "ASSP 2.2.1",
+                "ASSP 2.2.4"
+              ],
+              "gain": "surveillance",
+              "suite": "fin_suivie"
+            },
+            {
+              "id": "b",
+              "texte": "Je reste près d’elle et je lui parle pour la rassurer.",
+              "qualite": "partiel",
+              "retour": "Ta présence est utile. Surveille aussi sa respiration et sa conscience, et signale tout changement.",
+              "consequence": "L’infirmière te rappelle les signes à surveiller pendant l’attente.",
+              "refs": [
+                "ASSP 2.2.1",
+                "ASSP 2.2.4"
+              ],
+              "suite": "fin_accompagnee"
+            },
+            {
+              "id": "c",
+              "texte": "Je lui donne un verre d’eau pour la calmer, puis j’attends de voir si ça va mieux.",
+              "qualite": "a-revoir",
+              "retour": "Pas de boisson sans avis d’un professionnel : avec une confusion et une gêne respiratoire, elle risque de s’étouffer (fausse route). L’alerte est lancée : suis les consignes.",
+              "consequence": "L’infirmière arrête ton geste et te confie la surveillance, à côté d’elle.",
+              "refs": [
+                "ASSP 2.2.1",
+                "ASSP 2.2.4"
+              ],
+              "suite": "fin_accompagnee"
+            }
+          ]
+        },
+        "fin_suivie": {
+          "type": "fin",
+          "icone": "🚑",
+          "titre": "La relève est assurée",
+          "texte": "Les secours prennent en charge Mme Bernard. Ton rôle s’achève par une transmission claire. Personne n’attendait de toi un diagnostic."
+        },
+        "fin_accompagnee": {
+          "type": "fin",
+          "icone": "🤝",
+          "titre": "Tu progresses avec l’équipe",
+          "texte": "Les professionnels prennent en charge Mme Bernard. L’équipe t’a montré comment alerter, transmettre et surveiller sans dépasser ton rôle."
+        }
+      },
+      "aRetenir": "Signes nouveaux et inquiétants → alerte immédiate. Faits observés → transmission. Soins et diagnostic → professionnels habilités."
+    },
+    {
+      "id": "cas-aepa-affiche-conflit-01",
+      "filiere": "aepa",
+      "icone": "🖍️",
+      "titre": "Le feutre disputé",
+      "niveau": "seconde",
+      "lieu": "Accueil de loisirs · 15 h 15",
+      "role": "Tu es élève en stage d’animation. Julie, ton animatrice référente, co-anime l’atelier avec toi.",
+      "objectif": "Apaiser un conflit, écouter les deux enfants, relancer l’activité avec eux.",
+      "avertissement": "Situation sans blessure. En cas de blessure, de violence qui continue ou de mise en danger : arrêter l’activité, mettre en sécurité et prévenir le ou la responsable.",
+      "personnage": "🧒",
+      "scene": {
+        "decor": "atelier-feutre",
+        "numero": 1,
+        "heures": [
+          "15 h 15",
+          "15 h 17",
+          "15 h 22",
+          "15 h 40"
+        ],
+        "accroche": "Premier jour de stage au centre de loisirs. Deux enfants, un seul feutre, et tout le groupe te regarde."
+      },
+      "partage": {
+        "gros": "Deux enfants, un seul feutre. Tout le groupe te regarde.",
+        "bas": "Tu animes l’atelier. Tu fais quoi ?",
+        "message": "Tu es en stage au centre de loisirs, deux enfants se disputent un feutre et tout le groupe te regarde. Tu fais quoi ? Joue La Relève, saison 1, épisode 1 :"
+      },
+      "indicateurs": [
+        {
+          "id": "apaisement",
+          "label": "Retour au calme"
+        },
+        {
+          "id": "ecoute",
+          "label": "Écoute des deux enfants"
+        },
+        {
+          "id": "participation",
+          "label": "Coopération et réajustement"
+        }
+      ],
+      "refs": {
+        "AEPA C3.2.1": "Animer des activités socioéducatives et socioculturelles",
+        "AEPA C3.2.2": "Gérer le groupe et les personnes en s’adaptant aux situations rencontrées",
+        "AEPA C3.2.3": "Évaluer et réajuster son action",
+        "AEPA S3.2 C3": "Savoir associé : techniques de communication adaptées au public en situation d’animation"
+      },
+      "depart": "intro",
+      "noeuds": {
+        "intro": {
+          "type": "scene",
+          "titre": "L’affiche du quartier",
+          "texte": "Tu animes un atelier d’affiche avec Julie, ton animatrice référente, qui reste près du groupe. Lina, 9 ans, et Yanis, 10 ans, veulent le même feutre. Yanis le tire des mains de Lina. Elle crie ; les autres enfants s’arrêtent.",
+          "suite": "d1"
+        },
+        "d1": {
+          "type": "decision",
+          "titre": "Apaiser",
+          "texte": "Lina serre les poings. Yanis garde le feutre. Tout le groupe regarde.",
+          "question": "Que fais-tu d’abord ?",
+          "indice": "D’abord le calme et la sécurité. Savoir qui a raison viendra après.",
+          "aRetenir": "L’animateur sécurise et calme la situation sans humilier les enfants.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je m’approche calmement, je fais poser le feutre et j’invite chacun à reculer un peu.",
+              "qualite": "juste",
+              "retour": "Oui : tu arrêtes la tension sans désigner de coupable et tu gardes le groupe en sécurité.",
+              "consequence": "Le feutre est posé sur la table. Les deux enfants se calment ; les autres reprennent avec d’autres feutres.",
+              "refs": [
+                "AEPA C3.2.1",
+                "AEPA C3.2.2"
+              ],
+              "gain": "apaisement",
+              "suite": "suite_calme"
+            },
+            {
+              "id": "b",
+              "texte": "J’emmène Lina faire une pause avec moi pendant que Yanis continue.",
+              "qualite": "partiel",
+              "retour": "Une pause peut aider. Mais Lina ne doit pas se sentir punie, et Yanis garde le feutre : la dispute n’est pas réglée. Écoute les deux.",
+              "consequence": "Lina proteste : « C’est pas juste ! » Une collègue reprend le groupe ; tu proposes la pause aux deux enfants.",
+              "refs": [
+                "AEPA C3.2.2"
+              ],
+              "suite": "suite_guidee"
+            },
+            {
+              "id": "c",
+              "texte": "Je demande à un autre enfant de décider à qui revient le feutre.",
+              "qualite": "a-revoir",
+              "retour": "Faire arbitrer par un camarade peut aggraver le conflit. C’est l’adulte qui sécurise et rappelle les règles.",
+              "consequence": "L’enfant choisi est gêné et refuse. Ta collègue fait poser le feutre et t’aide à ramener le calme.",
+              "refs": [
+                "AEPA C3.2.2"
+              ],
+              "suite": "suite_guidee"
+            }
+          ]
+        },
+        "suite_calme": {
+          "type": "scene",
+          "titre": "Le groupe reprend",
+          "texte": "Lina et Yanis sont prêts à parler. Tu te mets à leur hauteur, en gardant un œil sur le reste du groupe.",
+          "suite": "d2"
+        },
+        "suite_guidee": {
+          "type": "scene",
+          "titre": "Le cadre est rétabli",
+          "texte": "Avec ta collègue, tu as arrêté la dispute. Lina et Yanis sont prêts à expliquer ce qui s’est passé.",
+          "suite": "d2"
+        },
+        "d2": {
+          "type": "decision",
+          "titre": "Écouter",
+          "texte": "Lina : « Il ne me laisse jamais choisir ! » Yanis : « On devait écrire le titre maintenant ! »",
+          "question": "Comment les écoutes-tu ?",
+          "indice": "Laisse parler les deux enfants. Cherche ce que chacun veut vraiment.",
+          "aRetenir": "Écouter sans accuser permet de comprendre le désaccord avant de chercher une solution.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je donne la parole à chacun, je redis avec mes mots ce que j’ai compris, puis je leur demande ce qu’ils veulent faire.",
+              "qualite": "juste",
+              "retour": "Tu écoutes les deux sans conclure trop vite. Tu comprends d’où vient le désaccord.",
+              "consequence": "Lina veut choisir les couleurs ; Yanis veut finir le titre. Tu comprends ce dont chacun a besoin.",
+              "refs": [
+                "AEPA C3.2.2",
+                "AEPA S3.2 C3"
+              ],
+              "gain": "ecoute",
+              "suite": "suite_compris"
+            },
+            {
+              "id": "b",
+              "texte": "Chacun raconte sa version, puis je donne le feutre à celui qui l’avait en premier.",
+              "qualite": "partiel",
+              "retour": "Écouter chacun, c’est bien. Mais donner le feutre sans chercher ce qu’ils veulent ne règle pas le désaccord : il reviendra.",
+              "consequence": "Yanis boude, Lina aussi. Tu découvres qu’ils veulent tous les deux participer au titre.",
+              "refs": [
+                "AEPA C3.2.2"
+              ],
+              "suite": "suite_aider"
+            },
+            {
+              "id": "c",
+              "texte": "Je fais voter le groupe pour savoir lequel des deux a eu tort.",
+              "qualite": "a-revoir",
+              "retour": "Un vote sur « qui a tort » expose les enfants au jugement des autres. Préfère l’écoute et la médiation, à l’écart du groupe.",
+              "consequence": "Ta collègue arrête le vote. Tu reprends l’échange à l’écart avec Lina et Yanis.",
+              "refs": [
+                "AEPA C3.2.2",
+                "AEPA S3.2 C3"
+              ],
+              "suite": "suite_aider"
+            }
+          ]
+        },
+        "suite_compris": {
+          "type": "scene",
+          "titre": "Une solution est possible",
+          "texte": "Lina veut choisir les couleurs, Yanis veut écrire le titre. Le groupe attend de reprendre l’affiche.",
+          "suite": "d3"
+        },
+        "suite_aider": {
+          "type": "scene",
+          "titre": "Les envies se précisent",
+          "texte": "Avec ton aide, les enfants finissent par dire ce qu’ils veulent : choisir les couleurs et écrire le titre.",
+          "suite": "d3"
+        },
+        "d3": {
+          "type": "decision",
+          "titre": "Relancer l’activité",
+          "texte": "Il reste vingt minutes. Tous les enfants doivent pouvoir participer.",
+          "question": "Comment proposes-tu de continuer ?",
+          "indice": "Une solution trouvée avec eux, faisable, où chacun participe.",
+          "aRetenir": "L’animateur aide les enfants à trouver un accord réaliste, puis vérifie qu’il fonctionne.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "On choisit ensemble deux rôles, et on fait le point dans dix minutes.",
+              "qualite": "juste",
+              "retour": "Très bien : la décision est partagée et tu prévois de réajuster si besoin.",
+              "consequence": "Lina choisit les couleurs, Yanis commence le titre. Dix minutes plus tard, ils demandent à échanger.",
+              "refs": [
+                "AEPA C3.2.2",
+                "AEPA C3.2.3"
+              ],
+              "gain": "participation",
+              "suite": "fin_partage"
+            },
+            {
+              "id": "b",
+              "texte": "Je décide moi-même qui fait quoi, puis je vérifie que chacun est d’accord.",
+              "qualite": "partiel",
+              "retour": "L’activité repart, mais un choix construit avec les enfants développerait davantage leur autonomie.",
+              "consequence": "Le travail reprend. Plus tard, tu proposes à Lina et Yanis d’échanger leurs rôles.",
+              "refs": [
+                "AEPA C3.2.2",
+                "AEPA C3.2.3"
+              ],
+              "suite": "fin_accompagnee"
+            },
+            {
+              "id": "c",
+              "texte": "Je leur rends le feutre et je les laisse trouver une solution seuls, sans intervenir.",
+              "qualite": "a-revoir",
+              "retour": "Juste après une dispute, l’adulte accompagne la recherche d’un accord et observe la reprise. Il ne laisse pas les enfants seuls avec le problème.",
+              "consequence": "La dispute recommence. Avec ta collègue, tu proposes des rôles et un moment pour en reparler.",
+              "refs": [
+                "AEPA C3.2.2",
+                "AEPA C3.2.3"
+              ],
+              "suite": "fin_accompagnee"
+            }
+          ]
+        },
+        "fin_partage": {
+          "type": "fin",
+          "icone": "🎨",
+          "titre": "L’affiche avance",
+          "texte": "L’atelier a repris. Lina et Yanis ont trouvé chacun leur place ; tu observes si l’accord tient et tu adaptes si besoin."
+        },
+        "fin_accompagnee": {
+          "type": "fin",
+          "icone": "🤝",
+          "titre": "Le groupe repart avec ton aide",
+          "texte": "L’atelier a repris grâce au cadre posé par l’équipe. La prochaine fois, associe davantage les enfants aux décisions."
+        }
+      },
+      "aRetenir": "Sécuriser sans humilier → écouter les besoins de chacun → construire une solution avec eux → vérifier qu’elle marche."
+    },
+    {
+      "id": "cas-assp-creche-morsure-02",
+      "filiere": "assp",
+      "icone": "🧸",
+      "titre": "Qui a mordu Jade ?",
+      "niveau": "seconde",
+      "lieu": "Crèche · 10 h 40",
+      "role": "Tu es élève en stage, sous la responsabilité de l’équipe.",
+      "objectif": "Sécuriser deux enfants, écrire une transmission objective, répondre à un parent sans trahir le secret professionnel.",
+      "avertissement": "Simulation pédagogique. En situation réelle, applique le protocole de la crèche : une morsure est toujours signalée à l’équipe, et les soins sont faits par les professionnels habilités.",
+      "personnage": "👧",
+      "scene": {
+        "decor": "creche-morsure",
+        "numero": 2,
+        "heures": [
+          "10 h 40",
+          "10 h 50",
+          "17 h 30",
+          "17 h 40"
+        ],
+        "accroche": "Un cri dans le coin jeux. Jade pleure, Tom reste figé. Ce soir, la mère de Jade voudra un nom."
+      },
+      "partage": {
+        "gros": "« Qui a mordu ma fille ? » Tu connais la réponse.",
+        "bas": "Sa mère attend. Tu dis quoi ?",
+        "message": "Tu es en stage à la crèche, une mère te demande qui a mordu sa fille, et tu le sais. Tu dis quoi ? Joue La Relève, saison 1, épisode 2 :"
+      },
+      "indicateurs": [
+        {
+          "id": "securite",
+          "label": "Enfants en sécurité"
+        },
+        {
+          "id": "transmission",
+          "label": "Transmission objective"
+        },
+        {
+          "id": "discretion",
+          "label": "Secret professionnel respecté"
+        }
+      ],
+      "refs": {
+        "ASSP 1.0": "Adopter une posture professionnelle adaptée",
+        "ASSP 1.1.5": "Adapter sa réponse en fonction des attitudes et comportements de la ou des personnes, en fonction de différentes situations dont situation de conflit",
+        "ASSP 2.2.1": "Observer la personne : conscience, respiration, douleur, état cutané, phanères, selles, urines, expectorations",
+        "ASSP 2.2.4": "Évaluer le caractère urgent d’une situation, agir en conséquence face à cette situation",
+        "ASSP 3.2.1": "Recenser et prioriser les informations à transmettre",
+        "ASSP 3.2.2": "Formaliser les données, les informations recueillies",
+        "ASSP 3.2.3": "Transmettre l’information aux destinataires concernés, à l’oral ou à l’écrit"
+      },
+      "depart": "intro",
+      "noeuds": {
+        "intro": {
+          "type": "scene",
+          "titre": "Un cri dans le coin jeux",
+          "texte": "Jade, 22 mois, et Tom, 20 mois, veulent la même poupée. Tom mord Jade à l’avant-bras. Elle hurle. Nadia, auxiliaire de puériculture, est à l’autre bout de la pièce.",
+          "suite": "d1"
+        },
+        "d1": {
+          "type": "decision",
+          "titre": "Sécuriser",
+          "texte": "Jade pleure et tient son bras. Tom a reculé, l’air surpris. Les autres enfants regardent.",
+          "question": "Que fais-tu tout de suite ?",
+          "indice": "Deux enfants ont besoin d’un adulte, et Nadia doit savoir ce qui vient de se passer.",
+          "aRetenir": "On sépare sans brusquer, on console, on prévient un professionnel. Un tout-petit qui mord n’est pas « méchant ».",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je me place entre eux, je console Jade et j’appelle Nadia.",
+              "qualite": "juste",
+              "retour": "Oui. Tu protèges les deux enfants, tu restes calme, et une professionnelle peut examiner le bras.",
+              "consequence": "Nadia examine le bras et fait le soin prévu par le protocole. Jade se calme contre toi.",
+              "refs": [
+                "ASSP 1.0",
+                "ASSP 2.2.1",
+                "ASSP 2.2.4"
+              ],
+              "gain": "securite",
+              "suite": "suite_1a"
+            },
+            {
+              "id": "b",
+              "texte": "Je console Jade et j’appelle Nadia.",
+              "qualite": "partiel",
+              "retour": "Tu prends soin de Jade et tu préviens la professionnelle. Pense aussi à empêcher une nouvelle morsure et à vérifier que Tom n’est pas seul.",
+              "consequence": "Nadia examine le bras de Jade pendant qu’une collègue s’occupe de Tom.",
+              "refs": [
+                "ASSP 1.0",
+                "ASSP 2.2.1",
+                "ASSP 2.2.4"
+              ],
+              "suite": "suite_1b"
+            },
+            {
+              "id": "c",
+              "texte": "Je gronde Tom devant les autres enfants, pour qu’il comprenne bien qu’on ne mord pas.",
+              "qualite": "a-revoir",
+              "retour": "À cet âge, un enfant mord souvent faute de mots. L’humilier ne lui apprend rien, et Jade attend. Dis calmement que mordre fait mal, puis aide-le à demander autrement.",
+              "consequence": "Nadia arrive, console Jade, puis se met à la hauteur de Tom : « Non. Mordre, ça fait mal. »",
+              "refs": [
+                "ASSP 1.0",
+                "ASSP 2.2.1",
+                "ASSP 2.2.4"
+              ],
+              "suite": "suite_1b"
+            }
+          ]
+        },
+        "suite_1a": {
+          "type": "scene",
+          "titre": "Le calme revient",
+          "texte": "Nadia constate une marque rouge à l’avant-bras gauche, peau intacte, et pose une compresse fraîche. Jade se calme, Tom joue près de Nadia. Il faut garder une trace.",
+          "suite": "d2"
+        },
+        "suite_1b": {
+          "type": "scene",
+          "titre": "Nadia t’accompagne",
+          "texte": "Nadia a examiné le bras : marque rouge à l’avant-bras gauche, peau intacte, compresse fraîche. Elle t’explique le protocole et te propose d’écrire la transmission.",
+          "suite": "d2"
+        },
+        "d2": {
+          "type": "decision",
+          "titre": "Écrire",
+          "texte": "Nadia te demande de préparer la transmission de Jade. Elle la relira avant ce soir.",
+          "question": "Qu’écris-tu ?",
+          "indice": "L’heure, l’endroit de la marque, son aspect, ce qui a été fait. Seulement ce qui sert au suivi de Jade.",
+          "aRetenir": "Une transmission décrit des faits utiles au suivi. On ne donne pas à la famille le nom de l’autre enfant : l’équipe garde ces informations sur le support prévu.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "« 10 h 40 : morsure avant-bras gauche, marque rouge, peau intacte. Compresse par Nadia. Calmée. »",
+              "qualite": "juste",
+              "retour": "Précis, daté, sans jugement : tout ce qu’il faut pour suivre Jade, et rien de plus.",
+              "consequence": "Nadia relit et valide : « Je n’ai rien à corriger. »",
+              "refs": [
+                "ASSP 3.2.1",
+                "ASSP 3.2.2",
+                "ASSP 3.2.3"
+              ],
+              "gain": "transmission",
+              "suite": "suite_2a"
+            },
+            {
+              "id": "b",
+              "texte": "« Petit incident ce matin dans le coin jeux, mais Jade a été consolée et tout va bien maintenant. »",
+              "qualite": "partiel",
+              "retour": "Le ton rassure, mais il manque l’essentiel : l’heure, l’endroit de la marque, son aspect, le soin. Le mot « morsure » doit apparaître.",
+              "consequence": "Nadia complète avec toi : « Si la marque change ce soir, ses parents doivent savoir d’où elle vient. »",
+              "refs": [
+                "ASSP 3.2.1",
+                "ASSP 3.2.2",
+                "ASSP 3.2.3"
+              ],
+              "suite": "suite_2b"
+            },
+            {
+              "id": "c",
+              "texte": "« Tom a encore mordu Jade ce matin. Il est agressif en ce moment et il faudrait prévenir ses parents. »",
+              "qualite": "a-revoir",
+              "retour": "Tu juges Tom, et tu ajoutes ce qui ne sert pas au suivi de Jade. Décris les faits, sur le support prévu.",
+              "consequence": "Nadia relit ton brouillon : « Ici, on parle de Jade. » Vous le reformulez ensemble avant de l’enregistrer.",
+              "refs": [
+                "ASSP 3.2.1",
+                "ASSP 3.2.2",
+                "ASSP 3.2.3"
+              ],
+              "suite": "suite_2b"
+            }
+          ]
+        },
+        "suite_2a": {
+          "type": "scene",
+          "titre": "Fin de journée",
+          "texte": "Il est 17 h 30. Les parents arrivent un par un. La mère de Jade entre, souriante.",
+          "quand": "Le soir même",
+          "suite": "d3"
+        },
+        "suite_2b": {
+          "type": "scene",
+          "titre": "Le message est complet",
+          "texte": "Avec Nadia, la transmission est claire. Il est 17 h 30 : la mère de Jade entre, souriante.",
+          "quand": "Le soir même",
+          "suite": "d3"
+        },
+        "d3": {
+          "type": "decision",
+          "titre": "Répondre",
+          "texte": "Nadia explique à la mère de Jade la morsure, la marque et le soin. Avant la fin, la mère se tourne vers toi : « Tu sais qui l’a mordue ? »",
+          "question": "Que lui réponds-tu ?",
+          "indice": "Elle a le droit d’être inquiète et de savoir ce qui est arrivé à sa fille. Pas de connaître le nom de l’autre enfant.",
+          "aRetenir": "On accueille l’émotion, on ne donne pas de nom, on passe le relais à un professionnel.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "« Je comprends que vous soyez inquiète. Je ne peux pas donner de nom, Nadia va vous expliquer. »",
+              "qualite": "juste",
+              "retour": "Tu accueilles son inquiétude, tu protèges l’autre enfant et tu passes le relais à la bonne personne.",
+              "consequence": "Nadia termine : les faits, le soin, ce que l’équipe met en place. La mère souffle : « Merci de me l’avoir dit clairement. »",
+              "refs": [
+                "ASSP 1.1.5",
+                "ASSP 3.2.3"
+              ],
+              "gain": "discretion",
+              "suite": "fin_a"
+            },
+            {
+              "id": "b",
+              "texte": "« Je préfère laisser Nadia vous expliquer ce qui s’est passé. »",
+              "qualite": "partiel",
+              "retour": "Tu passes le relais sans donner de nom. Tu peux aussi accueillir son inquiétude, et lui dire pourquoi tu ne donnes pas de nom.",
+              "consequence": "Nadia poursuit l’échange avec la mère de Jade et la rassure.",
+              "refs": [
+                "ASSP 1.1.5",
+                "ASSP 3.2.3"
+              ],
+              "suite": "fin_b"
+            },
+            {
+              "id": "c",
+              "texte": "« C’est Tom, mais ne vous inquiétez pas, il est petit et Nadia l’a tout de suite repris. »",
+              "qualite": "a-revoir",
+              "retour": "Même avec gentillesse, donner le nom trahit le secret professionnel et peut créer un conflit entre deux familles.",
+              "consequence": "Nadia intervient avec tact et recentre l’échange sur Jade. Plus tard, elle reprend avec toi la règle du secret.",
+              "refs": [
+                "ASSP 1.1.5",
+                "ASSP 3.2.3"
+              ],
+              "suite": "fin_b"
+            }
+          ]
+        },
+        "fin_a": {
+          "type": "fin",
+          "icone": "🔑",
+          "titre": "Le secret est bien gardé",
+          "texte": "Jade repart dans les bras de sa mère. Tom dit au revoir à Nadia. Les deux familles peuvent vous faire confiance."
+        },
+        "fin_b": {
+          "type": "fin",
+          "icone": "🤝",
+          "titre": "Nadia prend le relais",
+          "texte": "La mère de Jade repart rassurée. Avec Nadia, tu as vu comment dire la vérité sans donner de nom."
+        }
+      },
+      "aRetenir": "Protéger les deux enfants → écrire des faits → accueillir l’inquiétude du parent → ne jamais nommer l’autre enfant."
+    },
+    {
+      "id": "cas-assp-hopital-secret-03",
+      "filiere": "assp",
+      "icone": "💊",
+      "titre": "Promets-moi de ne rien dire",
+      "niveau": "premiere",
+      "lieu": "Hôpital · 10 h 05",
+      "role": "Tu es en stage de première. L’équipe te confie davantage, toujours sous sa responsabilité.",
+      "objectif": "Recevoir une confidence, transmettre à l’équipe de soins ce qui compte pour la santé, prévenir une chute, orienter la famille sans trahir le secret.",
+      "avertissement": "Simulation pédagogique. À l’hôpital, tu ne décides jamais seul de donner, de retirer, de modifier ou de faire reprendre un médicament. Tu préviens l’infirmière et tu respectes les consignes, le protocole et tes limites de compétences.",
+      "personnage": "👨",
+      "scene": {
+        "decor": "hopital-secret",
+        "numero": 1,
+        "heures": [
+          "10 h 05",
+          "10 h 07",
+          "10 h 20",
+          "11 h 20",
+          "11 h 30"
+        ],
+        "accroche": "M. Karim ouvre son tiroir. Quatre comprimés, cachés sous un mouchoir. « Tu gardes ça pour toi, d’accord ? »"
+      },
+      "partage": {
+        "gros": "« Promets-moi de ne rien dire. »",
+        "bas": "Il cache ses comprimés. Tu promets ?",
+        "message": "Tu es en stage à l’hôpital, un patient cache ses comprimés et te demande de garder le secret. Tu promets ? Joue La Relève, saison 2, épisode 1 :"
+      },
+      "indicateurs": [
+        {
+          "id": "confiance",
+          "label": "Réponse honnête"
+        },
+        {
+          "id": "transmission",
+          "label": "Transmission utile"
+        },
+        {
+          "id": "securite",
+          "label": "Chute évitée"
+        },
+        {
+          "id": "discretion",
+          "label": "Secret professionnel respecté"
+        }
+      ],
+      "refs": {
+        "ASSP 1.0": "Adopter une posture professionnelle adaptée",
+        "ASSP 1.1.2": "Créer une situation d’échange, favoriser le dialogue, l’expression de la personne, la coopération de la famille et l’entourage",
+        "ASSP 1.1.5": "Adapter sa réponse en fonction des attitudes et comportements de la ou des personnes, en fonction de différentes situations dont situation de conflit",
+        "ASSP 2.2.1": "Observer la personne : conscience, respiration, douleur, état cutané, phanères, selles, urines, expectorations",
+        "ASSP 2.2.4": "Évaluer le caractère urgent d’une situation, agir en conséquence face à cette situation",
+        "ASSP 3.2.1": "Recenser et prioriser les informations à transmettre",
+        "ASSP 3.2.3": "Transmettre l’information aux destinataires concernés, à l’oral ou à l’écrit"
+      },
+      "depart": "intro",
+      "noeuds": {
+        "intro": {
+          "type": "scene",
+          "titre": "Le tiroir",
+          "texte": "Tu refais le lit de M. Karim, 58 ans, hospitalisé depuis trois jours. Il ouvre son tiroir : quatre comprimés sous un mouchoir. « Ils me donnent le vertige. Je ne les prends plus. »",
+          "suite": "d1"
+        },
+        "d1": {
+          "type": "decision",
+          "titre": "Répondre",
+          "texte": "M. Karim referme le tiroir et te regarde : « Promets-moi de ne rien dire. »",
+          "question": "Que lui réponds-tu ?",
+          "indice": "Il te fait confiance. Peux-tu vraiment tenir cette promesse sans le mettre en danger ?",
+          "aRetenir": "On ne promet pas de cacher à l’équipe de soins une information utile à la santé. On le dit avec respect.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "« Je comprends pour les vertiges. Je ne peux pas promettre : l’infirmière doit le savoir. »",
+              "qualite": "juste",
+              "retour": "Honnête et respectueux. Il a le droit de refuser son traitement ; toi, tu transmets ses inquiétudes et tu ne touches pas au traitement.",
+              "consequence": "Il soupire, puis hoche la tête : « Bon. Mais dites-lui bien, pour les vertiges. »",
+              "refs": [
+                "ASSP 1.0",
+                "ASSP 1.1.2",
+                "ASSP 3.2.3"
+              ],
+              "gain": "confiance",
+              "suite": "suite_1a"
+            },
+            {
+              "id": "b",
+              "texte": "« Je vous propose d’en parler maintenant à l’infirmière, avec moi. »",
+              "qualite": "partiel",
+              "retour": "C’est une bonne proposition. Mais dis-lui aussi que tu dois transmettre cette information, même s’il ne veut pas en parler lui-même.",
+              "consequence": "Tu lui expliques ton rôle, puis tu vas prévenir Awa sans attendre.",
+              "refs": [
+                "ASSP 1.0",
+                "ASSP 1.1.2",
+                "ASSP 3.2.3"
+              ],
+              "suite": "suite_1b"
+            },
+            {
+              "id": "c",
+              "texte": "« C’est dangereux d’arrêter ! Prenez-en au moins un maintenant, je vais vous chercher un verre d’eau. »",
+              "qualite": "a-revoir",
+              "retour": "Faire prendre un médicament n’est pas ton rôle, et un comprimé oublié ne se rattrape jamais sans avis médical. Il a aussi le droit de refuser.",
+              "consequence": "Une aide-soignante entre et t’arrête : « On laisse tout en place et on prévient Awa. »",
+              "refs": [
+                "ASSP 1.0",
+                "ASSP 1.1.2",
+                "ASSP 3.2.3"
+              ],
+              "suite": "suite_1b"
+            }
+          ]
+        },
+        "suite_1a": {
+          "type": "scene",
+          "titre": "Une promesse honnête",
+          "texte": "M. Karim a accepté. Tu laisses les comprimés à leur place et tu vas trouver l’infirmière.",
+          "suite": "d2"
+        },
+        "suite_1b": {
+          "type": "scene",
+          "titre": "Dire la vérité",
+          "texte": "Les comprimés restent dans le tiroir. M. Karim sait que tu vas en parler. Tu pars trouver l’infirmière.",
+          "suite": "d2"
+        },
+        "d2": {
+          "type": "decision",
+          "titre": "Transmettre",
+          "texte": "Awa, l’infirmière, prépare son chariot dans le couloir. « Tu voulais me voir ? »",
+          "question": "Que lui dis-tu ?",
+          "indice": "Ce que tu as vu, ce qu’il a dit, quand. Pas ce que tu penses de lui.",
+          "aRetenir": "Ce que j’ai vu + ce que la personne a dit + l’heure. L’équipe de soins décide de la suite.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "« À 10 h 05, M. Karim m’a montré quatre comprimés dans son tiroir. Il dit ne plus les prendre : vertiges. »",
+              "qualite": "juste",
+              "retour": "Awa a tout : l’heure, ce que tu as vu et ce qu’il dit. Tu rapportes ses mots sans les juger.",
+              "consequence": "Awa pose son chariot : « Merci. Je préviens le médecin et je vais le voir tout de suite. »",
+              "refs": [
+                "ASSP 3.2.1",
+                "ASSP 3.2.3"
+              ],
+              "gain": "transmission",
+              "suite": "suite_2a"
+            },
+            {
+              "id": "b",
+              "texte": "« M. Karim ne supporte pas bien son traitement. Il faudrait passer le voir quand tu auras un moment. »",
+              "qualite": "partiel",
+              "retour": "L’information va à la bonne personne, mais il manque le fait principal : il ne prend plus ses comprimés. Et cela ne peut pas attendre.",
+              "consequence": "Awa te questionne : « Il les prend ou pas ? Depuis quand ? » Tu lui racontes le tiroir. Elle y va aussitôt.",
+              "refs": [
+                "ASSP 3.2.1",
+                "ASSP 3.2.3"
+              ],
+              "suite": "suite_2b"
+            },
+            {
+              "id": "c",
+              "texte": "« M. Karim ment à tout le monde depuis trois jours. Il fait n’importe quoi avec son traitement. »",
+              "qualite": "a-revoir",
+              "retour": "C’est un jugement, pas une information. Il a une raison, les vertiges, et elle est très utile au médecin.",
+              "consequence": "Awa te reprend doucement : « Dis-moi ce que tu as vu, et ce qu’il t’a dit. » Tu recommences avec les faits.",
+              "refs": [
+                "ASSP 3.2.1",
+                "ASSP 3.2.3"
+              ],
+              "suite": "suite_2b"
+            }
+          ]
+        },
+        "suite_2a": {
+          "type": "scene",
+          "titre": "Awa agit vite",
+          "texte": "Le médecin va revoir le traitement. Awa te remercie et te demande de retourner près de M. Karim.",
+          "suite": "d3"
+        },
+        "suite_2b": {
+          "type": "scene",
+          "titre": "Les faits sont clairs",
+          "texte": "Awa a maintenant l’information complète. Elle appelle le médecin et te renvoie près de M. Karim.",
+          "suite": "d3"
+        },
+        "d3": {
+          "type": "decision",
+          "titre": "Réagir",
+          "texte": "Pendant qu’Awa appelle le médecin, tu retournes voir M. Karim. Assis au bord du lit, il veut aller aux toilettes. Il pâlit : « Ça tourne… »",
+          "question": "Que fais-tu ?",
+          "indice": "Il a un vertige en ce moment même. Le plus grand risque, c’est la chute.",
+          "aRetenir": "Vertige : on ne fait pas lever la personne, on appelle, on reste avec elle.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je lui demande de ne pas se lever, je sonne et je reste à côté de lui.",
+              "qualite": "juste",
+              "retour": "Exact : pas de lever, un appel, une présence. Et tu observes ce que tu pourras transmettre.",
+              "consequence": "Awa arrive, l’aide à s’allonger et prend sa tension. « Heureusement que vous ne vous êtes pas levé. »",
+              "refs": [
+                "ASSP 2.2.1",
+                "ASSP 2.2.4"
+              ],
+              "gain": "securite",
+              "suite": "suite_3a"
+            },
+            {
+              "id": "b",
+              "texte": "Je lui demande de rester assis et je sonne pour appeler Awa.",
+              "qualite": "partiel",
+              "retour": "Tu évites le lever et tu donnes l’alerte. Mais reste à côté de lui en attendant, et observe son état pour le transmettre.",
+              "consequence": "Awa arrive. Tu lui signales la pâleur et les vertiges. M. Karim se penchait déjà pour se lever.",
+              "refs": [
+                "ASSP 2.2.1",
+                "ASSP 2.2.4"
+              ],
+              "suite": "suite_3b"
+            },
+            {
+              "id": "c",
+              "texte": "Je lui donne le bras jusqu’aux toilettes : elles sont juste à côté du lit.",
+              "qualite": "a-revoir",
+              "retour": "Un vertige, même pour trois pas, c’est un risque de chute pour lui comme pour toi. On ne fait pas lever une personne qui a la tête qui tourne.",
+              "consequence": "Awa entre et vous arrête : « On se rassoit. » M. Karim s’allonge, elle prend sa tension.",
+              "refs": [
+                "ASSP 2.2.1",
+                "ASSP 2.2.4"
+              ],
+              "suite": "suite_3b"
+            }
+          ]
+        },
+        "suite_3a": {
+          "type": "scene",
+          "titre": "M. Karim reste surveillé",
+          "texte": "M. Karim est allongé, sa tension est remontée. Le médecin passera avant midi. Tu notes l’heure du vertige pour Awa.",
+          "quand": "Une heure plus tard",
+          "suite": "d4"
+        },
+        "suite_3b": {
+          "type": "scene",
+          "titre": "Tout le monde respire",
+          "texte": "M. Karim est allongé, Awa surveille sa tension. Le médecin passera avant midi. Tu notes l’heure du vertige.",
+          "quand": "Une heure plus tard",
+          "suite": "d4"
+        },
+        "d4": {
+          "type": "decision",
+          "titre": "Informer ?",
+          "texte": "Dans le couloir, la fille de M. Karim t’arrête : « On m’a dit qu’il a eu un malaise. Qu’est-ce qu’il a ? On lui donne quoi ? »",
+          "question": "Que lui réponds-tu ?",
+          "indice": "Elle a raison de s’inquiéter. Mais qui peut parler de son état de santé et de son traitement ?",
+          "aRetenir": "Tu ne donnes pas d’informations de santé à la famille. Tu orientes vers le professionnel compétent, qui respecte la volonté du patient et le secret professionnel.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "« Je comprends votre inquiétude. Je vais prévenir Awa pour qu’elle vous oriente. »",
+              "qualite": "juste",
+              "retour": "Tu accueilles son inquiétude sans rien dire de sa santé, et tu l’orientes vers la bonne personne.",
+              "consequence": "Awa demande d’abord à M. Karim s’il est d’accord, puis reçoit sa fille dans le bureau.",
+              "refs": [
+                "ASSP 1.1.5",
+                "ASSP 3.2.3"
+              ],
+              "gain": "discretion",
+              "suite": "fin_a"
+            },
+            {
+              "id": "b",
+              "texte": "« Je ne peux pas vous renseigner sur sa santé. Adressez-vous à l’infirmière. »",
+              "qualite": "partiel",
+              "retour": "Tu respectes le secret. Pour accompagner cette personne inquiète, propose aussi d’aller prévenir l’infirmière toi-même.",
+              "consequence": "Elle te demande où trouver Awa. Tu l’accompagnes jusqu’au poste de soins.",
+              "refs": [
+                "ASSP 1.1.5",
+                "ASSP 3.2.3"
+              ],
+              "suite": "fin_b"
+            },
+            {
+              "id": "c",
+              "texte": "« Il ne prenait plus ses comprimés à cause des vertiges. Le médecin va changer le traitement. »",
+              "qualite": "a-revoir",
+              "retour": "Tout est vrai, mais ce n’est pas à toi de le dire, et M. Karim n’a pas donné son accord. C’est le secret professionnel.",
+              "consequence": "Awa entend la fin de ta phrase. Elle invite la fille de M. Karim à s’asseoir, puis reprendra la règle avec toi.",
+              "refs": [
+                "ASSP 1.1.5",
+                "ASSP 3.2.3"
+              ],
+              "suite": "fin_b"
+            }
+          ]
+        },
+        "fin_a": {
+          "type": "fin",
+          "icone": "🤲",
+          "titre": "Une confiance respectée",
+          "texte": "Le médecin réévalue le traitement avec M. Karim. Avec son accord, l’équipe répond aux questions de sa fille. Avant ton départ, il te glisse : « Tu as bien fait de ne pas promettre. »"
+        },
+        "fin_b": {
+          "type": "fin",
+          "icone": "🤝",
+          "titre": "Awa veille avec toi",
+          "texte": "M. Karim est en sécurité. Avec son accord, l’équipe répond à sa fille. Avec Awa, tu reprends les bons réflexes : ne rien promettre, transmettre, orienter."
+        }
+      },
+      "aRetenir": "Ne pas promettre le silence → transmettre les faits et les mots de la personne → vertige : ne pas faire lever, sonner, rester → laisser l’équipe de soins informer la famille."
+    },
+    {
+      "id": "cas-aepa-residence-refus-02",
+      "filiere": "aepa",
+      "icone": "🪗",
+      "titre": "Vos jeux de bébé, gardez-les",
+      "niveau": "premiere",
+      "lieu": "Résidence autonomie · mardi, 14 h 30",
+      "role": "Tu es en stage de première. L’équipe te confie un atelier, et compte sur toi.",
+      "objectif": "Accueillir un refus, proposer sans imposer, adapter l’activité aux réactions du groupe, en faire un bilan utile à l’équipe.",
+      "avertissement": "Simulation pédagogique. Une personne a toujours le droit de refuser une activité. Un refus nouveau ou un repli inhabituel se signale à l’équipe.",
+      "personnage": "👴",
+      "scene": {
+        "decor": "residence-accordeon",
+        "numero": 1,
+        "heures": [
+          "Mardi 14 h 30",
+          "Mardi 15 h",
+          "Jeudi 15 h",
+          "Jeudi 15 h 20",
+          "Jeudi 16 h"
+        ],
+        "accroche": "Tu as préparé un loto. M. Roche repousse le carton devant tout le monde. Et il n’a pas fini."
+      },
+      "partage": {
+        "gros": "« Vos jeux de bébé, gardez-les. »",
+        "bas": "Tu animes l’atelier. Tu réponds quoi ?",
+        "message": "Tu es en stage dans une résidence autonomie, et un monsieur te lance : « Vos jeux de bébé, gardez-les. » Tu réponds quoi ? Joue La Relève, saison 2, épisode 1 :"
+      },
+      "indicateurs": [
+        {
+          "id": "respect",
+          "label": "Refus respecté"
+        },
+        {
+          "id": "participation",
+          "label": "Projet choisi ensemble"
+        },
+        {
+          "id": "adaptation",
+          "label": "Activité adaptée"
+        },
+        {
+          "id": "bilan",
+          "label": "Bilan utile à l’équipe"
+        }
+      ],
+      "refs": {
+        "AEPA C2.1.1": "Recueillir les demandes, attentes, souhaits de la personne âgée et de son entourage, pour adapter son intervention",
+        "AEPA C2.2.2": "Construire « ses » démarches d’animation, adaptées aux objectifs du projet et aux publics, en privilégiant le mode participatif",
+        "AEPA C2.3.2": "Animer des activités mobilisant des techniques participatives et adaptées aux attentes, aux troubles cognitifs et aux capacités motrices de chaque personne",
+        "AEPA C2.3.3": "Accompagner les personnes âgées dans leurs projets et/ou leurs réalisations (culturelles, artistiques…) dans une démarche participative",
+        "AEPA C2.3.4": "Gérer une dynamique de groupe tout en associant une gestion individuelle des participants",
+        "AEPA C2.3.5": "Observer les comportements, recueillir les avis de la personne âgée (y compris pendant les temps transitionnels) et les transmettre aux autres membres de l’équipe",
+        "AEPA C2.3.6": "Évaluer et réaliser un bilan"
+      },
+      "depart": "intro",
+      "noeuds": {
+        "intro": {
+          "type": "scene",
+          "titre": "Le carton repoussé",
+          "texte": "Huit résidents s’installent pour le loto. M. Roche, 82 ans, repousse son carton : « Vos jeux de bébé, gardez-les. » Autour de la table, plus personne ne parle.",
+          "suite": "d1"
+        },
+        "d1": {
+          "type": "decision",
+          "titre": "Accueillir",
+          "texte": "M. Roche croise les bras. Les autres résidents attendent ta réaction.",
+          "question": "Que lui réponds-tu ?",
+          "indice": "Il a le droit de refuser. Il vient aussi de te dire quelque chose d’utile.",
+          "aRetenir": "Un refus est un choix à respecter. C’est aussi une information sur les goûts de la personne.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "« Vous avez le droit de refuser. Qu’est-ce qui vous plairait, à vous ? »",
+              "qualite": "juste",
+              "retour": "Tu respectes son choix et tu ouvres la discussion, sans le forcer ni te vexer.",
+              "consequence": "Il hésite : « De la vraie musique. J’ai joué de l’accordéon dans les bals pendant trente ans. »",
+              "refs": [
+                "AEPA C2.1.1"
+              ],
+              "gain": "respect",
+              "suite": "suite_1a"
+            },
+            {
+              "id": "b",
+              "texte": "« Comme vous voulez, monsieur Roche. » Et je lance la partie.",
+              "qualite": "partiel",
+              "retour": "Tu respectes son refus et le groupe joue : c’est correct. Mais tu passes à côté de ce qu’il voulait te dire.",
+              "consequence": "Après la partie, une résidente te souffle : « Vous savez, il jouait de l’accordéon dans les bals. »",
+              "refs": [
+                "AEPA C2.1.1"
+              ],
+              "suite": "suite_1b"
+            },
+            {
+              "id": "c",
+              "texte": "« Allez, papi, faites un petit effort ! Vous allez voir, on va bien s’amuser tous ensemble. »",
+              "qualite": "a-revoir",
+              "retour": "« Papi » et ce ton le traitent comme un enfant : c’est justement ce qu’il te reproche. Et on n’insiste pas après un refus.",
+              "consequence": "Il se lève pour partir. Inès, l’animatrice, l’accompagne et l’écoute : il lui parle de ses années d’accordéon.",
+              "refs": [
+                "AEPA C2.1.1"
+              ],
+              "suite": "suite_1b"
+            }
+          ]
+        },
+        "suite_1a": {
+          "type": "scene",
+          "titre": "Une autre musique",
+          "texte": "Le loto a repris. M. Roche est resté assis près de la fenêtre. Il te parle des bals du samedi soir.",
+          "suite": "d2"
+        },
+        "suite_1b": {
+          "type": "scene",
+          "titre": "Une piste à suivre",
+          "texte": "L’ambiance est retombée. Tu sais maintenant ce qui compte pour M. Roche. Tu en parles avec Inès.",
+          "suite": "d2"
+        },
+        "d2": {
+          "type": "decision",
+          "titre": "Proposer",
+          "texte": "M. Roche a été accordéoniste de bal. Inès te dit : « Il y a peut-être une idée. Comment tu t’y prendrais ? »",
+          "question": "Que proposes-tu ?",
+          "indice": "C’est son histoire et son talent. Qui doit décider de ce qu’il en fait ?",
+          "aRetenir": "On construit l’activité avec la personne. Elle choisit sa place, et elle peut dire non.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je propose à M. Roche de préparer avec nous un atelier musical, puis je demande leurs idées aux autres.",
+              "qualite": "juste",
+              "retour": "Tu lui donnes le choix et un vrai rôle. Il peut accepter, refuser ou proposer autre chose.",
+              "consequence": "Il réfléchit : « Jouer, je ne sais pas. Mais choisir les chansons, ça oui. »",
+              "refs": [
+                "AEPA C2.1.1",
+                "AEPA C2.2.2",
+                "AEPA C2.3.3"
+              ],
+              "gain": "participation",
+              "suite": "suite_2a"
+            },
+            {
+              "id": "b",
+              "texte": "Je prépare un atelier musical, puis je demande à M. Roche ce qu’il en pense.",
+              "qualite": "partiel",
+              "retour": "L’idée correspond à ses goûts. Mais associe-le dès le départ, pour qu’il choisisse la forme de l’atelier et sa place.",
+              "consequence": "Inès te suggère de l’associer dès le départ. Il préfère choisir les chansons.",
+              "refs": [
+                "AEPA C2.1.1",
+                "AEPA C2.2.2",
+                "AEPA C2.3.3"
+              ],
+              "suite": "suite_2b"
+            },
+            {
+              "id": "c",
+              "texte": "Je raconte son passé aux autres résidents, pour qu’ils insistent tous ensemble et qu’il finisse par accepter.",
+              "qualite": "a-revoir",
+              "retour": "Son histoire lui appartient : c’est à lui de la raconter. Et la pression du groupe n’est pas un choix.",
+              "consequence": "Inès t’arrête. Vous allez le voir tous les deux : il accepte de choisir les chansons.",
+              "refs": [
+                "AEPA C2.1.1",
+                "AEPA C2.2.2",
+                "AEPA C2.3.3"
+              ],
+              "suite": "suite_2b"
+            }
+          ]
+        },
+        "suite_2a": {
+          "type": "scene",
+          "titre": "Le choix de M. Roche",
+          "texte": "Il a rempli une page entière de titres. Jeudi, la salle est pleine.",
+          "quand": "Deux jours plus tard",
+          "suite": "d3"
+        },
+        "suite_2b": {
+          "type": "scene",
+          "titre": "Le projet change de forme",
+          "texte": "M. Roche a choisi les chansons, à son rythme. Jeudi, la salle est pleine.",
+          "quand": "Deux jours plus tard",
+          "suite": "d3"
+        },
+        "d3": {
+          "type": "decision",
+          "titre": "Adapter",
+          "texte": "Jeudi, 15 h. Neuf résidents sont là. M. Roche présente chacune des cinq chansons choisies. À la troisième, Mme Petit se bouche les oreilles et deux résidents ne suivent plus les paroles.",
+          "question": "Que fais-tu ?",
+          "indice": "Le groupe te parle sans mots. Que faut-il changer pour que chacun puisse rester ?",
+          "aRetenir": "Observer, demander, ajuster : c’est l’activité qui s’adapte aux personnes.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je baisse le son, je demande à chacun ce qui le gêne et j’ajuste.",
+              "qualite": "juste",
+              "retour": "Tu observes, tu vérifies avec eux, tu réajustes. Chacun peut rester, participer autrement ou partir.",
+              "consequence": "Son plus bas, paroles en gros caractères : Mme Petit fredonne. M. Roche annonce la suivante.",
+              "refs": [
+                "AEPA C2.3.2",
+                "AEPA C2.3.4"
+              ],
+              "gain": "adaptation",
+              "suite": "suite_3a"
+            },
+            {
+              "id": "b",
+              "texte": "Je propose à Mme Petit de rejoindre le salon, au calme, pendant que les autres continuent.",
+              "qualite": "partiel",
+              "retour": "Proposer un endroit calme peut aider, si elle le souhaite. Mais essaie d’abord de changer l’activité, pour ne pas l’écarter.",
+              "consequence": "Mme Petit répond : « Je veux rester, c’est juste trop fort ! » Tu baisses le son.",
+              "refs": [
+                "AEPA C2.3.2",
+                "AEPA C2.3.4"
+              ],
+              "suite": "suite_3b"
+            },
+            {
+              "id": "c",
+              "texte": "Je continue comme prévu : il ne reste que deux chansons.",
+              "qualite": "a-revoir",
+              "retour": "Si une partie du groupe décroche, l’activité ne marche plus pour tous. Deux chansons, c’est long quand le son fait mal.",
+              "consequence": "Mme Petit se lève pour partir. Inès baisse le son, et elle se rassoit. Tu distribues les paroles en gros caractères.",
+              "refs": [
+                "AEPA C2.3.2",
+                "AEPA C2.3.4"
+              ],
+              "suite": "suite_3b"
+            }
+          ]
+        },
+        "suite_3a": {
+          "type": "scene",
+          "titre": "Toute la salle chante",
+          "texte": "Le son est plus doux, les paroles circulent. Mme Petit fredonne. À 16 h, M. Roche range sa liste de chansons.",
+          "suite": "d4"
+        },
+        "suite_3b": {
+          "type": "scene",
+          "titre": "L’atelier va au bout",
+          "texte": "Tu ajustes jusqu’à la dernière chanson. À 16 h, M. Roche range sa liste de chansons et la salle se vide.",
+          "suite": "d4"
+        },
+        "d4": {
+          "type": "decision",
+          "titre": "Faire le bilan",
+          "heure": "Jeudi 16 h",
+          "texte": "Les résidents sont partis. Inès ouvre le classeur de l’atelier : « Qu’est-ce qu’on note pour l’équipe, et pour la prochaine fois ? »",
+          "question": "Qu’écris-tu dans le bilan ?",
+          "indice": "Qui a participé et comment, ce qui a gêné, ce que tu changerais. Des faits, pas des étiquettes.",
+          "aRetenir": "Un bilan décrit la participation, les réactions et les ajustements, puis propose une suite. Il sert à toute l’équipe.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "« 9 présents. M. Roche a choisi et présenté 5 chansons. Mme Petit gênée par le son : baisser, paroles en gros. »",
+              "qualite": "juste",
+              "retour": "Des faits, une gêne observée et deux ajustements concrets : la prochaine personne qui anime saura quoi faire.",
+              "consequence": "Inès range le classeur : « Avec ça, n’importe qui peut reprendre l’atelier la semaine prochaine. »",
+              "refs": [
+                "AEPA C2.3.5",
+                "AEPA C2.3.6"
+              ],
+              "gain": "bilan",
+              "suite": "fin_a"
+            },
+            {
+              "id": "b",
+              "texte": "« Très bonne séance, tout le monde a participé et a beaucoup aimé les chansons. À refaire bientôt avec M. Roche. »",
+              "qualite": "partiel",
+              "retour": "Tu proposes une suite, c’est utile. Mais « tout le monde a aimé » n’est pas vrai pour Mme Petit, et l’équipe ne saura pas quoi ajuster.",
+              "consequence": "Inès te demande : « Et Mme Petit ? » Vous ajoutez ensemble le son trop fort et l’idée des paroles en gros caractères.",
+              "refs": [
+                "AEPA C2.3.5",
+                "AEPA C2.3.6"
+              ],
+              "suite": "fin_b"
+            },
+            {
+              "id": "c",
+              "texte": "« M. Roche, d’abord très désagréable, a ensuite monopolisé tout l’atelier. Mme Petit n’aime pas la musique. »",
+              "qualite": "a-revoir",
+              "retour": "Ce sont des jugements. Ils collent une étiquette à M. Roche et à Mme Petit, et ne disent pas ce qui s’est passé.",
+              "consequence": "Inès barre « désagréable » et « monopolisé » : « Qu’est-ce que tu as vu, exactement ? » Vous réécrivez avec les faits.",
+              "refs": [
+                "AEPA C2.3.5",
+                "AEPA C2.3.6"
+              ],
+              "suite": "fin_b"
+            }
+          ]
+        },
+        "fin_a": {
+          "type": "fin",
+          "icone": "🪗",
+          "titre": "Encore une !",
+          "texte": "En partant, M. Roche demande : « Et la semaine prochaine, on fait quoi ? » Il a trouvé sa place, et ton bilan permettra à l’équipe de la lui garder."
+        },
+        "fin_b": {
+          "type": "fin",
+          "icone": "🤝",
+          "titre": "La salle a chanté",
+          "texte": "L’atelier est bouclé. Avec Inès, tu as vu ce qu’un bon bilan doit dire : qui a participé, ce qui a gêné, ce qu’on change."
+        }
+      },
+      "aRetenir": "Respecter le refus → chercher ce qui plaît → construire avec la personne → observer et réajuster → écrire un bilan avec des faits."
+    },
+    {
+      "id": "cas-aepa-sortie-compte-03",
+      "filiere": "aepa",
+      "icone": "🦆",
+      "titre": "Onze. Ils étaient douze.",
+      "niveau": "seconde",
+      "lieu": "Sortie au parc · 15 h 50",
+      "role": "Tu es élève en stage d’animation, avec l’équipe.",
+      "objectif": "Donner l’alerte sans attendre, garder le groupe en sécurité, transmettre un signalement précis, accueillir l’enfant retrouvé.",
+      "avertissement": "Simulation pédagogique. Un enfant qui disparaît près d’un point d’eau, c’est une urgence : la responsable organise la recherche et fait appeler tout de suite le 112 ou le 17, sans attendre. Le reste du groupe reste encadré.",
+      "personnage": "👦",
+      "scene": {
+        "decor": "parc-compte",
+        "numero": 2,
+        "heures": [
+          "15 h 50",
+          "15 h 51",
+          "15 h 53",
+          "15 h 58"
+        ],
+        "accroche": "C’est l’heure de rentrer. Tu comptes les enfants. Onze. Tu recomptes. Onze."
+      },
+      "partage": {
+        "gros": "Tu comptes les enfants. Onze. Ils étaient douze.",
+        "bas": "Tu es en sortie. Tu fais quoi ?",
+        "message": "Tu es en stage, en sortie au parc. Tu comptes les enfants : onze. Ils étaient douze. Tu fais quoi ? Joue La Relève, saison 1, épisode 2 :"
+      },
+      "indicateurs": [
+        {
+          "id": "alerte",
+          "label": "Alerte sans délai"
+        },
+        {
+          "id": "signalement",
+          "label": "Signalement précis"
+        },
+        {
+          "id": "accueil",
+          "label": "Retour rassurant"
+        }
+      ],
+      "refs": {
+        "AEPA C3.2.2": "Gérer le groupe et les personnes en s’adaptant aux situations rencontrées",
+        "AEPA C3.3": "Encadrer le public sur l’intégralité du temps d’accueil",
+        "AEPA C3.3.1": "Accueillir le public dans sa diversité et au cours des différents temps de la journée"
+      },
+      "depart": "intro",
+      "noeuds": {
+        "intro": {
+          "type": "scene",
+          "titre": "Le compte n’y est pas",
+          "texte": "Les enfants sont regroupés près des bancs. Tu comptes : onze. Tu recomptes : onze. Il manque Sacha, 7 ans, tee-shirt jaune et sac bleu. Tu l’as vu aux jeux à 15 h 45. Au bout de l’allée, il y a une mare.",
+          "suite": "d1"
+        },
+        "d1": {
+          "type": "decision",
+          "titre": "Alerter",
+          "texte": "Samira, la responsable, range le matériel à dix mètres. Hugo et Camille, animateurs, sont avec toi. Les enfants commencent à s’agiter.",
+          "question": "Que fais-tu tout de suite ?",
+          "indice": "Chaque minute compte. Et onze enfants ont toujours besoin d’être surveillés.",
+          "aRetenir": "Un enfant manque près de l’eau : on alerte la responsable tout de suite, les secours sont appelés sans attendre, et le groupe reste surveillé.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "J’alerte Samira aussitôt et je garde le groupe assis avec Camille.",
+              "qualite": "juste",
+              "retour": "Oui. L’alerte part tout de suite et les onze autres restent en sécurité.",
+              "consequence": "Samira arrive en courant, fait appeler les secours et organise la recherche : « Qui l’a vu en dernier ? »",
+              "refs": [
+                "AEPA C3.3",
+                "AEPA C3.2.2"
+              ],
+              "gain": "alerte",
+              "suite": "suite_1a"
+            },
+            {
+              "id": "b",
+              "texte": "Je vais prévenir Samira qu’il manque un enfant.",
+              "qualite": "partiel",
+              "retour": "Tu alertes sans attendre, c’est l’essentiel. Préviens aussi Hugo et Camille, et dis tout de suite quel enfant manque.",
+              "consequence": "Samira fait appeler les secours et organise la recherche. Elle te demande qui manque.",
+              "refs": [
+                "AEPA C3.3",
+                "AEPA C3.2.2"
+              ],
+              "suite": "suite_1b"
+            },
+            {
+              "id": "c",
+              "texte": "Je pars en courant vers la mare et je laisse les enfants avec Hugo et Camille.",
+              "qualite": "a-revoir",
+              "retour": "Ton envie d’aller vite est normale. Mais si tu pars sans prévenir, personne n’organise la recherche, et Samira ne sait pas qu’un enfant manque.",
+              "consequence": "Hugo te rappelle et alerte Samira. Elle fait appeler les secours et organise la recherche, en commençant par la mare.",
+              "refs": [
+                "AEPA C3.3",
+                "AEPA C3.2.2"
+              ],
+              "suite": "suite_1b"
+            }
+          ]
+        },
+        "suite_1a": {
+          "type": "scene",
+          "titre": "La recherche s’organise",
+          "texte": "Les secours sont prévenus. Camille reste avec toi et les onze enfants. Samira a besoin d’informations pour la recherche.",
+          "suite": "d2"
+        },
+        "suite_1b": {
+          "type": "scene",
+          "titre": "Samira prend la main",
+          "texte": "Les secours sont prévenus et le groupe est regroupé avec Camille. Samira a besoin d’informations pour la recherche.",
+          "suite": "d2"
+        },
+        "d2": {
+          "type": "decision",
+          "titre": "Signaler",
+          "texte": "Samira a son téléphone en main. Lina lève le doigt : « Il voulait revoir les canards. »",
+          "question": "Que dis-tu à Samira ?",
+          "indice": "De quoi as-tu besoin pour reconnaître un enfant que tu n’as jamais vu ?",
+          "aRetenir": "Un bon signalement : prénom, âge, vêtements, dernier endroit, heure, et tout indice utile.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "« Sacha, 7 ans, tee-shirt jaune, sac bleu. Vu aux jeux à 15 h 45. Il parlait des canards. »",
+              "qualite": "juste",
+              "retour": "Un inconnu pourrait le reconnaître. Et l’indice de Lina dit où chercher en premier.",
+              "consequence": "Samira transmet le signalement aux secours. Hugo part vers la mare, Camille reste avec toi.",
+              "refs": [
+                "AEPA C3.3",
+                "AEPA C3.2.2"
+              ],
+              "gain": "signalement",
+              "suite": "suite_2a"
+            },
+            {
+              "id": "b",
+              "texte": "« C’est Sacha, un petit brun. Il était encore là tout à l’heure, il ne doit pas être loin. »",
+              "qualite": "partiel",
+              "retour": "Le prénom ne suffit pas, et « tout à l’heure » ne veut rien dire. Il manque les vêtements, l’heure, le lieu et l’indice de Lina.",
+              "consequence": "Samira te questionne : « Habillé comment ? Vu où ? » Tu complètes. Hugo part vers la mare.",
+              "refs": [
+                "AEPA C3.3",
+                "AEPA C3.2.2"
+              ],
+              "suite": "suite_2b"
+            },
+            {
+              "id": "c",
+              "texte": "« C’est Sacha, évidemment. Il n’écoute jamais les consignes, il fallait s’y attendre. »",
+              "qualite": "a-revoir",
+              "retour": "Le juger n’aide pas à le retrouver. On cherche un enfant, pas un coupable.",
+              "consequence": "Samira t’arrête : « Ses vêtements ? » Lina répond avant toi : « Un tee-shirt jaune ! » Hugo part vers la mare.",
+              "refs": [
+                "AEPA C3.3",
+                "AEPA C3.2.2"
+              ],
+              "suite": "suite_2b"
+            }
+          ]
+        },
+        "suite_2a": {
+          "type": "scene",
+          "titre": "Cinq longues minutes",
+          "texte": "Tu restes avec Camille et les enfants. Samira est au téléphone avec les secours. Puis une voix au bout de l’allée : « Je l’ai ! »",
+          "suite": "d3"
+        },
+        "suite_2b": {
+          "type": "scene",
+          "titre": "Le signalement est complet",
+          "texte": "Samira et les secours ont ce qu’il faut. Tu restes avec Camille et les enfants. Puis une voix au bout de l’allée : « Je l’ai ! »",
+          "suite": "d3"
+        },
+        "d3": {
+          "type": "decision",
+          "titre": "Accueillir",
+          "texte": "Hugo revient avec Sacha, retrouvé sur le chemin, à l’extérieur de la barrière de la mare. Samira vérifie qu’il n’est pas blessé. Il pleure : « Je vous trouvais plus. »",
+          "question": "Que fais-tu ?",
+          "indice": "Il a eu peur, lui aussi. La règle, on la reprend une fois qu’il est calmé.",
+          "aRetenir": "D’abord rassurer, puis comprendre, puis reprendre la règle. Jamais d’humiliation devant le groupe.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je me mets à sa hauteur, je le rassure, puis je l’écoute raconter.",
+              "qualite": "juste",
+              "retour": "Tu accueilles sa peur avant de parler de la règle. C’est comme ça qu’il la retiendra.",
+              "consequence": "Sacha explique : il voulait dire au revoir aux canards. Vous reprenez ensemble la règle : on prévient avant de s’éloigner.",
+              "refs": [
+                "AEPA C3.2.2",
+                "AEPA C3.3.1"
+              ],
+              "gain": "accueil",
+              "suite": "fin_a"
+            },
+            {
+              "id": "b",
+              "texte": "Je lui dis que tout va bien et je le remets vite dans le rang, pour ne pas rater le bus.",
+              "qualite": "partiel",
+              "retour": "Le rassurer, oui. Mais il a besoin qu’on prenne une minute, et le groupe aussi a eu peur.",
+              "consequence": "Dans le bus, il pleure encore. Samira s’assoit près de lui et l’écoute.",
+              "refs": [
+                "AEPA C3.2.2",
+                "AEPA C3.3.1"
+              ],
+              "suite": "fin_b"
+            },
+            {
+              "id": "c",
+              "texte": "Je lui explique devant tout le groupe qu’il nous a fait peur et qu’il ne viendra plus en sortie.",
+              "qualite": "a-revoir",
+              "retour": "L’humilier ne lui apprend pas la règle, et il n’osera plus rien te dire. Une sanction ne se décide pas à chaud, ni sans la responsable.",
+              "consequence": "Samira prend Sacha à part et le rassure. Elle reprend la règle avec lui, au calme.",
+              "refs": [
+                "AEPA C3.2.2",
+                "AEPA C3.3.1"
+              ],
+              "suite": "fin_b"
+            }
+          ]
+        },
+        "fin_a": {
+          "type": "fin",
+          "icone": "🦆",
+          "titre": "Douze",
+          "texte": "Tu recomptes : douze. Samira prévient les secours, la famille et l’organisateur, et l’événement est signalé aux services de l’État. Avec l’équipe, vous revoyez la sortie : compter à chaque changement de lieu, répartir les adultes, rester vigilants près de l’eau."
+        },
+        "fin_b": {
+          "type": "fin",
+          "icone": "🤝",
+          "titre": "Le groupe est au complet",
+          "texte": "Tu recomptes : douze. Samira prévient les secours, la famille et l’organisateur, et l’événement est signalé. Puis elle fait le point avec toi : alerter d’abord, décrire ensuite, rassurer toujours."
+        }
+      },
+      "aRetenir": "Alerter tout de suite → garder le groupe → décrire précisément → rassurer avant de reprendre la règle."
+    },
+    {
+      "id": "cas-assp-domicile-chute-04",
+      "filiere": "assp",
+      "icone": "🚪",
+      "titre": "Elle n’ouvre pas la porte",
+      "niveau": "premiere",
+      "lieu": "Domicile · 9 h",
+      "role": "Tu es en stage de première. L’équipe te confie davantage, toujours sous sa responsabilité.",
+      "objectif": "Prendre au sérieux une absence de réponse, alerter, ne pas faire de geste à risque après une chute, transmettre par écrit.",
+      "avertissement": "Simulation pédagogique. En situation réelle, applique la procédure du service : on prévient tout de suite le ou la responsable, et on appelle le 15 (ou le 112) si la personne est en danger. On ne relève jamais une personne qui a mal ou qui a pu se blesser.",
+      "personnage": "👵",
+      "scene": {
+        "decor": "domicile-chute",
+        "numero": 2,
+        "heures": [
+          "9 h",
+          "9 h 02",
+          "9 h 05",
+          "9 h 08",
+          "9 h 45"
+        ],
+        "accroche": "Mme Lefèvre t’attend à 9 h, comme chaque mardi. Tu sonnes. Rien. La télévision est allumée."
+      },
+      "partage": {
+        "gros": "Tu sonnes. Elle ne répond pas.",
+        "bas": "Elle t’attend pourtant. Tu fais quoi ?",
+        "message": "Tu es en stage à domicile. Une dame qui t’attend ne répond pas, et sa télé est allumée. Tu fais quoi ? Joue La Relève, saison 2, épisode 2 :"
+      },
+      "indicateurs": [
+        {
+          "id": "vigilance",
+          "label": "Absence prise au sérieux"
+        },
+        {
+          "id": "presence",
+          "label": "Personne rassurée"
+        },
+        {
+          "id": "securite",
+          "label": "Pas de geste à risque"
+        },
+        {
+          "id": "transmission",
+          "label": "Écrit complet"
+        }
+      ],
+      "refs": {
+        "ASSP 1.1": "Accueillir, communiquer avec la personne, sa famille, son entourage",
+        "ASSP 2.2.1": "Observer la personne : conscience, respiration, douleur, état cutané, phanères, selles, urines, expectorations",
+        "ASSP 2.2.4": "Évaluer le caractère urgent d’une situation, agir en conséquence face à cette situation",
+        "ASSP 3.2.1": "Recenser et prioriser les informations à transmettre",
+        "ASSP 3.2.2": "Formaliser les données, les informations recueillies",
+        "ASSP 3.2.3": "Transmettre l’information aux destinataires concernés, à l’oral ou à l’écrit",
+        "ASSP 3.2.4": "Renseigner des documents assurant la traçabilité des activités"
+      },
+      "depart": "intro",
+      "noeuds": {
+        "intro": {
+          "type": "scene",
+          "titre": "Mardi, 9 h",
+          "texte": "Tu accompagnes Sophie, auxiliaire de vie, chez Mme Lefèvre, 84 ans, qui vit seule. Sophie se gare au bout de la rue et te dit : « Va sonner, j’arrive. »",
+          "suite": "d1"
+        },
+        "d1": {
+          "type": "decision",
+          "titre": "Sonner",
+          "texte": "Tu sonnes deux fois. Personne n’ouvre. Derrière la porte, la télévision est allumée. D’habitude, Mme Lefèvre ouvre tout de suite.",
+          "question": "Que fais-tu ?",
+          "indice": "Elle t’attend, et elle ne sort presque jamais seule. Que peut vouloir dire ce silence ?",
+          "aRetenir": "Une personne fragile qui ne répond pas alors qu’elle est attendue : on vérifie et on prévient tout de suite.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je frappe, je l’appelle par son nom et j’écoute, puis je préviens Sophie.",
+              "qualite": "juste",
+              "retour": "Tu vérifies sans attendre et tu préviens la professionnelle. Ce silence n’est pas normal.",
+              "consequence": "Une voix faible, derrière la porte : « Je suis tombée… » Sophie arrive en courant.",
+              "refs": [
+                "ASSP 2.2.1",
+                "ASSP 2.2.4"
+              ],
+              "gain": "vigilance",
+              "suite": "suite_1a"
+            },
+            {
+              "id": "b",
+              "texte": "J’appelle son téléphone fixe et j’attends Sophie devant la porte sans rien lui dire.",
+              "qualite": "partiel",
+              "retour": "Appeler est une bonne idée. Mais Sophie doit savoir tout de suite que Mme Lefèvre ne répond pas : elle connaît la procédure.",
+              "consequence": "Le téléphone sonne dans le vide. Sophie te rejoint et frappe : « Je suis tombée… », répond une voix faible.",
+              "refs": [
+                "ASSP 2.2.1",
+                "ASSP 2.2.4"
+              ],
+              "suite": "suite_1b"
+            },
+            {
+              "id": "c",
+              "texte": "Elle est sûrement chez sa fille. Je lui laisse un mot dans la boîte aux lettres.",
+              "qualite": "a-revoir",
+              "retour": "Elle t’attend et ne répond pas : c’est inhabituel. Ça se vérifie toujours, et on prévient Sophie.",
+              "consequence": "Sophie arrive et frappe à la porte. Une voix faible répond : « Je suis tombée… »",
+              "refs": [
+                "ASSP 2.2.1",
+                "ASSP 2.2.4"
+              ],
+              "suite": "suite_1b"
+            }
+          ]
+        },
+        "suite_1a": {
+          "type": "scene",
+          "titre": "Une voix faible",
+          "texte": "Mme Lefèvre est tombée. Sophie sort son téléphone pour retrouver le code de la boîte à clés. Chaque seconde compte.",
+          "suite": "d2"
+        },
+        "suite_1b": {
+          "type": "scene",
+          "titre": "Il se passe quelque chose",
+          "texte": "Mme Lefèvre est tombée. Sophie cherche le code de la boîte à clés dans son téléphone.",
+          "suite": "d2"
+        },
+        "d2": {
+          "type": "decision",
+          "titre": "Rassurer",
+          "texte": "La porte est fermée à clé. Sophie cherche le code dans son téléphone. Derrière la porte, Mme Lefèvre gémit.",
+          "question": "Que fais-tu pendant ce temps ?",
+          "indice": "Elle est seule, au sol, et elle a peur. Qu’est-ce qui peut l’aider tout de suite ?",
+          "aRetenir": "Parler à la personne, se présenter, lui dire que l’aide arrive : la rassurer fait déjà partie des secours.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je lui parle à travers la porte : qui je suis, que l’aide arrive, où elle a mal.",
+              "qualite": "juste",
+              "retour": "Elle sait qu’elle n’est plus seule, et ce qu’elle te dit sera utile aux secours.",
+              "consequence": "« J’ai mal à la hanche… Je suis dans la salle de bain. » Sophie appelle le 15 sans attendre, puis ouvre avec la clé.",
+              "refs": [
+                "ASSP 1.1",
+                "ASSP 2.2.4"
+              ],
+              "gain": "presence",
+              "suite": "suite_2a"
+            },
+            {
+              "id": "b",
+              "texte": "Je cours chercher la voisine du dessus : elle a peut-être un double des clés.",
+              "qualite": "partiel",
+              "retour": "Chercher une solution est une bonne idée, mais Sophie a déjà le code. En partant, tu laisses Mme Lefèvre seule avec sa peur.",
+              "consequence": "Quand tu reviens, Sophie a appelé le 15 et ouvert la porte. Mme Lefèvre est dans la salle de bain et se tient la hanche.",
+              "refs": [
+                "ASSP 1.1",
+                "ASSP 2.2.4"
+              ],
+              "suite": "suite_2b"
+            },
+            {
+              "id": "c",
+              "texte": "La fenêtre de la cuisine est entrouverte : je passe par là pour la rejoindre plus vite.",
+              "qualite": "a-revoir",
+              "retour": "Tu pourrais te blesser, et entrer par une fenêtre n’est pas ton rôle. Sophie a le code : quelques secondes suffisent.",
+              "consequence": "Sophie te retient : « On attend, j’ai le code. » Elle appelle le 15 et ouvre. Mme Lefèvre est au sol, dans la salle de bain.",
+              "refs": [
+                "ASSP 1.1",
+                "ASSP 2.2.4"
+              ],
+              "suite": "suite_2b"
+            }
+          ]
+        },
+        "suite_2a": {
+          "type": "scene",
+          "titre": "La porte s’ouvre",
+          "texte": "Le 15 est prévenu. Vous entrez : Mme Lefèvre est allongée sur le carrelage de la salle de bain.",
+          "suite": "d3"
+        },
+        "suite_2b": {
+          "type": "scene",
+          "titre": "La porte s’ouvre",
+          "texte": "Le 15 est prévenu. Sophie entre la première, tu la suis jusqu’à la salle de bain.",
+          "suite": "d3"
+        },
+        "d3": {
+          "type": "decision",
+          "titre": "Agir",
+          "texte": "Mme Lefèvre est allongée au sol, consciente. Elle a froid, se tient la hanche et dit être tombée vers 7 h : « Aidez-moi à me relever, je vous en prie. »",
+          "question": "Que fais-tu ?",
+          "indice": "Elle a mal à la hanche après une chute. Que risque-t-on en la déplaçant ?",
+          "aRetenir": "Après une chute avec douleur : on ne la relève pas, on ne la fait pas asseoir. On couvre, on rassure, on reste, on suit les consignes du 15.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je ne la relève pas : je la couvre, je reste et je surveille son état.",
+              "qualite": "juste",
+              "retour": "Exact : on ne déplace pas une personne qui a mal après une chute. Sophie donne au 15 ce que vous savez : consciente, mal à la hanche, tombée vers 7 h.",
+              "consequence": "Le médecin du 15 confirme : ne pas la bouger. Les pompiers sont en route.",
+              "refs": [
+                "ASSP 2.2.1",
+                "ASSP 2.2.4"
+              ],
+              "gain": "securite",
+              "suite": "suite_3a"
+            },
+            {
+              "id": "b",
+              "texte": "Je lui explique pourquoi elle ne doit pas bouger et je reste près d’elle.",
+              "qualite": "partiel",
+              "retour": "C’est bien de ne pas la déplacer. Pense aussi à la protéger du froid et à surveiller son état, en suivant les consignes du 15.",
+              "consequence": "Sophie te demande d’aller chercher une couverture, sans déplacer Mme Lefèvre.",
+              "refs": [
+                "ASSP 2.2.1",
+                "ASSP 2.2.4"
+              ],
+              "suite": "suite_3b"
+            },
+            {
+              "id": "c",
+              "texte": "On la relève à deux avec Sophie, doucement, et on l’installe dans son lit.",
+              "qualite": "a-revoir",
+              "retour": "Relever une personne qui a mal peut aggraver une fracture, et vous blesser toutes les deux. C’est aux secours d’évaluer.",
+              "consequence": "Sophie t’arrête avant tout geste : « Elle a mal à la hanche, on ne la relève pas. » Vous restez près d’elle et suivez les consignes du 15.",
+              "refs": [
+                "ASSP 2.2.1",
+                "ASSP 2.2.4"
+              ],
+              "suite": "suite_3b"
+            }
+          ]
+        },
+        "suite_3a": {
+          "type": "scene",
+          "titre": "L’attente",
+          "texte": "Tu restes près d’elle et tu lui tiens la main. Elle te raconte qu’elle a glissé en se levant.",
+          "suite": "d4"
+        },
+        "suite_3b": {
+          "type": "scene",
+          "titre": "L’attente",
+          "texte": "Mme Lefèvre est couverte. Sophie reste au téléphone avec le 15, tu restes près d’elle.",
+          "suite": "d4"
+        },
+        "d4": {
+          "type": "decision",
+          "titre": "Écrire",
+          "heure": "9 h 40",
+          "texte": "À 9 h 30, les pompiers emmènent Mme Lefèvre à l’hôpital. Sophie prévient le service et, avec l’accord de Mme Lefèvre, sa fille. Elle te demande d’écrire la transmission sur le support prévu : « Je relirai avec toi. »",
+          "question": "Qu’écris-tu ?",
+          "indice": "Les prochaines personnes à lire ce cahier n’étaient pas là. De quoi ont-elles besoin ?",
+          "aRetenir": "Écrit de liaison : heures, ce qu’on a trouvé, ce que la personne a dit, la durée au sol, ce qui a été fait, qui a été prévenu.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "« 9 h : pas de réponse. Au sol, consciente, mal à la hanche, tombée vers 7 h. Non déplacée, couverte. 15 appelé, pompiers 9 h 30. »",
+              "qualite": "juste",
+              "retour": "L’heure, l’état, la durée au sol, ce qui a été fait : les autres intervenants comprennent tout de suite.",
+              "consequence": "Sophie relit et valide : « C’est clair, le service saura ce qui s’est passé. »",
+              "refs": [
+                "ASSP 3.2.1",
+                "ASSP 3.2.2",
+                "ASSP 3.2.3",
+                "ASSP 3.2.4"
+              ],
+              "gain": "transmission",
+              "suite": "fin_a"
+            },
+            {
+              "id": "b",
+              "texte": "« Mme Lefèvre est tombée ce matin dans sa salle de bain. Elle est partie à l’hôpital avec les pompiers, et sa famille est au courant. »",
+              "qualite": "partiel",
+              "retour": "C’est vrai, mais trop vague : il manque l’heure, son état quand vous l’avez trouvée, et qui l’a prise en charge.",
+              "consequence": "Sophie t’aide à compléter : l’heure, la hanche, l’appel au 15, l’heure des pompiers.",
+              "refs": [
+                "ASSP 3.2.1",
+                "ASSP 3.2.2",
+                "ASSP 3.2.3",
+                "ASSP 3.2.4"
+              ],
+              "suite": "fin_b"
+            },
+            {
+              "id": "c",
+              "texte": "« Mme Lefèvre ne devrait plus vivre seule chez elle. Il faudrait que sa fille pense sérieusement à un EHPAD. »",
+              "qualite": "a-revoir",
+              "retour": "C’est un avis, pas une information. Il n’a pas sa place dans le cahier, et ce choix revient à Mme Lefèvre, avec l’équipe et sa famille.",
+              "consequence": "Sophie barre la phrase : « On écrit ce qu’on a vu et fait. Le reste, on en parle en équipe. »",
+              "refs": [
+                "ASSP 3.2.1",
+                "ASSP 3.2.2",
+                "ASSP 3.2.3",
+                "ASSP 3.2.4"
+              ],
+              "suite": "fin_b"
+            }
+          ]
+        },
+        "fin_a": {
+          "type": "fin",
+          "icone": "🚑",
+          "titre": "Prise en charge à temps",
+          "texte": "Mme Lefèvre est prise en charge à l’hôpital. Sophie te rappelle que ne pas la déplacer a limité le risque d’aggraver une blessure."
+        },
+        "fin_b": {
+          "type": "fin",
+          "icone": "🤝",
+          "titre": "Sophie te montre",
+          "texte": "Mme Lefèvre est entre de bonnes mains. Sur le trottoir, Sophie reprend avec toi : vérifier, rassurer, ne pas relever, écrire."
+        }
+      },
+      "aRetenir": "Absence inhabituelle : vérifier et prévenir → rassurer → après une chute avec douleur, ne pas relever → écrire l’heure, l’état, les actions, qui a été prévenu."
+    },
+    {
+      "id": "cas-assp-bionettoyage-05",
+      "filiere": "assp",
+      "icone": "🧽",
+      "titre": "Chambre 12, précautions contact",
+      "niveau": "terminale",
+      "lieu": "Soins de longue durée · 9 h",
+      "role": "Tu es en stage de terminale. Ce matin, tu proposes l’organisation du bionettoyage de l’aile B à Mme Diallo, ta tutrice : elle valide et supervise.",
+      "objectif": "Organiser le bionettoyage dans le bon ordre, former une stagiaire, tenir le protocole en équipe, assurer la traçabilité.",
+      "avertissement": "Simulation pédagogique. En situation réelle, suis le protocole de l’établissement et les consignes de l’équipe d’hygiène : les produits, l’ordre des tâches et les équipements dépendent du germe en cause.",
+      "personnage": "🧑",
+      "scene": {
+        "decor": "couloir-bionettoyage",
+        "numero": 1,
+        "heures": [
+          "9 h",
+          "9 h 10",
+          "10 h 30",
+          "11 h 15",
+          "11 h 50"
+        ],
+        "accroche": "Aujourd’hui, c’est toi qui organises, sous l’œil de ta tutrice. Six chambres, deux personnes avec toi, et sur une porte, une affiche jaune."
+      },
+      "partage": {
+        "gros": "Six chambres. Une stagiaire. Et la chambre 12.",
+        "bas": "C’est toi qui organises. Tu commences par où ?",
+        "message": "Tu es en stage de terminale, et c’est toi qui coordonnes le bionettoyage ce matin, avec une chambre en précautions contact. Tu t’y prends comment ? Joue La Relève, saison 3, épisode 1 :"
+      },
+      "indicateurs": [
+        {
+          "id": "organisation",
+          "label": "Organisation adaptée"
+        },
+        {
+          "id": "tutorat",
+          "label": "Stagiaire accompagnée"
+        },
+        {
+          "id": "equipe",
+          "label": "Protocole respecté"
+        },
+        {
+          "id": "tracabilite",
+          "label": "Traçabilité vérifiée"
+        }
+      ],
+      "refs": {
+        "ASSP 1.0": "Adopter une posture professionnelle adaptée",
+        "ASSP 2.3": "Assurer l’hygiène de l’environnement proche de la personne et veiller au bon état de fonctionnement du lit, des aides techniques, des dispositifs médicaux dans l’environnement de la personne",
+        "ASSP 3.2.4": "Renseigner des documents assurant la traçabilité des activités",
+        "ASSP 3.3.2": "Repérer des anomalies, des dysfonctionnements, des évènements indésirables dans les activités menées",
+        "ASSP 3.4": "Coordonner et conduire une équipe de bio nettoyage",
+        "ASSP 3.4.2": "Planifier et organiser des activités, des postes de travail et prévoir les équipements de protection associés",
+        "ASSP 3.4.3": "Contrôler l’action au regard des protocoles en vigueur, des consignes",
+        "ASSP 3.5.2": "Accompagner le stagiaire et participer au projet d’encadrement, au tutorat du stagiaire"
+      },
+      "depart": "intro",
+      "noeuds": {
+        "intro": {
+          "type": "scene",
+          "titre": "Le planning",
+          "texte": "Mme Diallo, la gouvernante, est ta tutrice. Elle te demande de préparer le planning de six chambres avec Kevin, agent de service, et Léa, élève de seconde à son premier stage. Elle valide ton planning et reste disponible. Sur la porte de la chambre 12, une affiche jaune : « Précautions complémentaires contact ».",
+          "suite": "d1"
+        },
+        "d1": {
+          "type": "decision",
+          "titre": "Organiser",
+          "texte": "Kevin et Léa attendent devant les chariots. « On commence où ? »",
+          "question": "Dans quel ordre organises-tu le travail ?",
+          "indice": "Le protocole du service dit par quelle chambre finir. Et le matériel peut transporter un germe d’une chambre à l’autre.",
+          "aRetenir": "Respecte l’ordre prévu par le protocole du service. Le chariot reste dans le couloir ; le matériel est adapté aux précautions indiquées.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Les cinq autres d’abord, puis la 12 avec son matériel prévu. Je leur explique pourquoi.",
+              "qualite": "juste",
+              "retour": "Tu respectes le protocole et tu limites le risque de transmission. Et l’équipe sait pourquoi.",
+              "consequence": "Mme Diallo valide le planning. Kevin hoche la tête, Léa note l’ordre sur son carnet.",
+              "refs": [
+                "ASSP 2.3",
+                "ASSP 3.4",
+                "ASSP 3.4.2"
+              ],
+              "gain": "organisation",
+              "suite": "suite_1a"
+            },
+            {
+              "id": "b",
+              "texte": "La 12 en dernier. Pour le matériel, je n’ai pas encore vérifié ce qu’il faut pour elle.",
+              "qualite": "partiel",
+              "retour": "L’ordre convient. Vérifie maintenant avec Mme Diallo le matériel prévu pour cette chambre.",
+              "consequence": "Mme Diallo te montre le matériel prévu pour la 12, dans le local.",
+              "refs": [
+                "ASSP 2.3",
+                "ASSP 3.4",
+                "ASSP 3.4.2"
+              ],
+              "suite": "suite_1b"
+            },
+            {
+              "id": "c",
+              "texte": "On commence par la 12 : c’est la plus longue, autant s’en débarrasser tant qu’on est en forme.",
+              "qualite": "a-revoir",
+              "retour": "Cet ordre ne respecte pas le protocole, et il risque de transporter le germe dans les cinq autres chambres.",
+              "consequence": "Kevin hésite : « D’habitude, on la fait en dernier… » Mme Diallo reprend le planning avec toi.",
+              "refs": [
+                "ASSP 2.3",
+                "ASSP 3.4",
+                "ASSP 3.4.2"
+              ],
+              "suite": "suite_1b"
+            }
+          ]
+        },
+        "suite_1a": {
+          "type": "scene",
+          "titre": "C’est parti",
+          "heure": "10 h 30",
+          "texte": "Les cinq premières chambres avancent bien. Il est 10 h 30, place à la chambre 12.",
+          "suite": "d2"
+        },
+        "suite_1b": {
+          "type": "scene",
+          "titre": "Le planning est revu",
+          "heure": "10 h 30",
+          "texte": "Le matériel prévu pour la 12 est prêt. À 10 h 30, place à la chambre 12.",
+          "suite": "d2"
+        },
+        "d2": {
+          "type": "decision",
+          "titre": "Former",
+          "heure": "10 h 30",
+          "texte": "Mme Diallo a vérifié que Léa peut participer, sous surveillance. Le protocole prévoit surblouse et gants. Devant l’affiche, Léa s’inquiète : « Je n’ai jamais mis de surblouse. Je fais comment ? »",
+          "question": "Comment l’accompagnes-tu ?",
+          "indice": "C’est son premier stage. Comment as-tu appris, toi ?",
+          "aRetenir": "Accompagner une stagiaire : montrer, expliquer pourquoi, faire faire, puis vérifier avant d’entrer.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je lui montre chaque étape en expliquant pourquoi, puis je la regarde faire avant d’entrer.",
+              "qualite": "juste",
+              "retour": "Tu montres, tu expliques, tu vérifies. Mme Diallo valide son habillage avant l’entrée.",
+              "consequence": "Léa s’habille dans le bon ordre : friction des mains, surblouse, gants. Mme Diallo vérifie : « C’est bon. »",
+              "refs": [
+                "ASSP 1.0",
+                "ASSP 3.5.2"
+              ],
+              "gain": "tutorat",
+              "suite": "suite_2a"
+            },
+            {
+              "id": "b",
+              "texte": "Je lui montre la fiche affichée sur la porte : « Tout est écrit, suis bien les étapes dans l’ordre. »",
+              "qualite": "partiel",
+              "retour": "La fiche est une bonne aide. Mais pour une première fois, elle a besoin de quelqu’un qui montre et qui vérifie.",
+              "consequence": "Léa met ses gants avant la friction des mains. Avec Mme Diallo, tu reprends l’habillage étape par étape.",
+              "refs": [
+                "ASSP 1.0",
+                "ASSP 3.5.2"
+              ],
+              "suite": "suite_2b"
+            },
+            {
+              "id": "c",
+              "texte": "Je lui dis d’entrer et de s’équiper comme Kevin, sans vérifier.",
+              "qualite": "a-revoir",
+              "retour": "Imiter un collègue ne suffit pas. Léa a besoin d’une démonstration et d’une vérification avant d’entrer.",
+              "consequence": "Mme Diallo arrête Léa avant l’entrée et reprend l’habillage avec vous deux.",
+              "refs": [
+                "ASSP 1.0",
+                "ASSP 3.5.2"
+              ],
+              "suite": "suite_2b"
+            }
+          ]
+        },
+        "suite_2a": {
+          "type": "scene",
+          "titre": "Dans la chambre 12",
+          "texte": "Léa travaille avec toi, Kevin entretient les surfaces. Tout se passe bien, jusqu’au moment où les sacs manquent.",
+          "suite": "d3"
+        },
+        "suite_2b": {
+          "type": "scene",
+          "titre": "Dans la chambre 12",
+          "texte": "Léa est habillée correctement. Kevin entretient les surfaces. Jusqu’au moment où les sacs manquent.",
+          "suite": "d3"
+        },
+        "d3": {
+          "type": "decision",
+          "titre": "Tenir le cap",
+          "texte": "Kevin s’apprête à sortir de la chambre 12 avec ses gants et sa surblouse, pour aller chercher un sac poubelle dans le couloir. « Vite fait, on est en retard. »",
+          "question": "Que fais-tu ?",
+          "indice": "Il a de l’expérience, et il est pressé. Mais le germe, lui, sort de la chambre avec ses gants.",
+          "aRetenir": "On tient le protocole même en équipe et même pressé. On le dit calmement, en expliquant, et on cherche une solution ensemble.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je l’arrête calmement, je lui explique pourquoi et je fais apporter un sac propre.",
+              "qualite": "juste",
+              "retour": "Tu évites une rupture du protocole sans l’humilier. S’il doit sortir, il retire d’abord ses protections au lieu prévu et fait une friction des mains.",
+              "consequence": "Kevin reste dans la chambre : « T’as raison. » Léa lui passe un sac. Vous finissez à l’heure.",
+              "refs": [
+                "ASSP 1.0",
+                "ASSP 3.3.2",
+                "ASSP 3.4.3"
+              ],
+              "gain": "equipe",
+              "suite": "suite_3a"
+            },
+            {
+              "id": "b",
+              "texte": "Je demande tout de suite à Mme Diallo de venir rappeler le protocole.",
+              "qualite": "partiel",
+              "retour": "Demander l’aide de ta tutrice est approprié. Mais avertis aussi Kevin tout de suite, pour qu’il ne sorte pas ainsi.",
+              "consequence": "Le temps que Mme Diallo arrive, Kevin est sorti. Elle fait traiter les surfaces touchées et reprend le protocole avec vous.",
+              "refs": [
+                "ASSP 1.0",
+                "ASSP 3.3.2",
+                "ASSP 3.4.3"
+              ],
+              "suite": "suite_3b"
+            },
+            {
+              "id": "c",
+              "texte": "Je le laisse faire : il travaille ici depuis des années et connaît le service mieux que moi.",
+              "qualite": "a-revoir",
+              "retour": "Son expérience ne protège pas les résidents. Coordonner, c’est aussi oser rappeler la règle.",
+              "consequence": "Léa, qui a tout vu, demande : « Donc on peut sortir avec les gants ? » Mme Diallo fait traiter les surfaces touchées et reprend les consignes avec l’équipe.",
+              "refs": [
+                "ASSP 1.0",
+                "ASSP 3.3.2",
+                "ASSP 3.4.3"
+              ],
+              "suite": "suite_3b"
+            }
+          ]
+        },
+        "suite_3a": {
+          "type": "scene",
+          "titre": "Fin de matinée",
+          "heure": "11 h 45",
+          "texte": "Il est 11 h 45. Les six chambres sont propres. Il reste à faire le point.",
+          "suite": "d4"
+        },
+        "suite_3b": {
+          "type": "scene",
+          "titre": "Fin de matinée",
+          "heure": "11 h 45",
+          "texte": "Il est 11 h 45. Le travail est fini, et tu dois rendre compte.",
+          "suite": "d4"
+        },
+        "d4": {
+          "type": "decision",
+          "titre": "Tracer",
+          "heure": "11 h 45",
+          "texte": "Les six chambres sont faites. En sortant de la 12, tu remarques que le distributeur de solution hydroalcoolique de la porte est vide. Mme Diallo attend ton retour.",
+          "question": "Que fais-tu ?",
+          "indice": "Qu’est-ce que l’équipe de l’après-midi doit savoir ? Et ce distributeur vide, à qui le dire ?",
+          "aRetenir": "Chaque intervention est tracée selon les règles du service, par la personne qui l’a faite. Tu vérifies que c’est exact et tu signales tout écart.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je vérifie que chaque passage est tracé, chambre par chambre, et je signale le distributeur vide.",
+              "qualite": "juste",
+              "retour": "La fiche dit qui a fait quoi, et le manque sera réglé avant le prochain soin.",
+              "consequence": "Mme Diallo fait remplacer le distributeur dans le quart d’heure : « Bonne coordination. »",
+              "refs": [
+                "ASSP 3.2.4",
+                "ASSP 3.3.2",
+                "ASSP 3.4.3"
+              ],
+              "gain": "tracabilite",
+              "suite": "fin_a"
+            },
+            {
+              "id": "b",
+              "texte": "Je signale le distributeur vide à Mme Diallo, puis je lui dis que les chambres sont terminées.",
+              "qualite": "partiel",
+              "retour": "Le manque est signalé, c’est bien. Il reste à vérifier que la fiche de traçabilité est remplie.",
+              "consequence": "Mme Diallo fait remplacer le flacon selon le protocole et vérifie les fiches avec toi.",
+              "refs": [
+                "ASSP 3.2.4",
+                "ASSP 3.3.2",
+                "ASSP 3.4.3"
+              ],
+              "suite": "fin_b"
+            },
+            {
+              "id": "c",
+              "texte": "Je dis à Mme Diallo que tout s’est bien passé. Kevin remplira la fiche, il a l’habitude de le faire.",
+              "qualite": "a-revoir",
+              "retour": "Rien n’est vérifié, et le distributeur vide n’est pas signalé. Tu dois t’assurer que tout est tracé : personne ne signe à la place d’un autre.",
+              "consequence": "À 14 h, une soignante ne trouve pas de solution hydroalcoolique devant la chambre 12. Mme Diallo vient te voir.",
+              "refs": [
+                "ASSP 3.2.4",
+                "ASSP 3.3.2",
+                "ASSP 3.4.3"
+              ],
+              "suite": "fin_b"
+            }
+          ]
+        },
+        "fin_a": {
+          "type": "fin",
+          "icone": "🏅",
+          "titre": "Coordination réussie",
+          "texte": "Mme Diallo note dans ton bilan de stage : « Organise, explique, tient le protocole. » Léa te demande si tu seras encore là demain."
+        },
+        "fin_b": {
+          "type": "fin",
+          "icone": "🤝",
+          "titre": "Mme Diallo t’accompagne",
+          "texte": "La matinée est bouclée. Avec Mme Diallo, tu reprends ce qui fait une bonne coordination : l’ordre, l’explication, le protocole, la trace."
+        }
+      },
+      "aRetenir": "Chambre en précautions contact en dernier, avec son matériel → montrer, faire faire, vérifier → rappeler la règle sans humilier → tracer et signaler."
+    },
+    {
+      "id": "cas-aepa-acm-exclusion-04",
+      "filiere": "aepa",
+      "icone": "🧩",
+      "titre": "Toi, tu joues pas avec nous",
+      "niveau": "premiere",
+      "lieu": "Accueil de loisirs · mercredi, 14 h",
+      "role": "Tu es en stage de première. L’équipe te confie un atelier, et compte sur toi.",
+      "objectif": "Prévenir l’exclusion dans le jeu, écouter un enfant mis à l’écart, le protéger, transmettre à l’équipe, réajuster son projet.",
+      "avertissement": "Simulation pédagogique. Une mise à l’écart qui se répète peut être du harcèlement : elle se signale toujours à la direction de l’accueil.",
+      "personnage": "🧒",
+      "scene": {
+        "decor": "acm-exclusion",
+        "numero": 2,
+        "heures": [
+          "Mercredi 14 h",
+          "14 h 05",
+          "15 h 30",
+          "16 h 20",
+          "18 h"
+        ],
+        "accroche": "Ton projet « Jeux du monde » commence. Les équipes se forment. Et Maël reste seul."
+      },
+      "partage": {
+        "gros": "« Toi, tu joues pas avec nous. »",
+        "bas": "Tu animes le jeu. Tu fais quoi ?",
+        "message": "Tu es en stage dans un accueil de loisirs, et un enfant se fait rejeter au moment de former les équipes. Tu fais quoi ? Joue La Relève, saison 2, épisode 2 :"
+      },
+      "indicateurs": [
+        {
+          "id": "inclusion",
+          "label": "Participation de chacun"
+        },
+        {
+          "id": "ecoute",
+          "label": "Écoute de l’enfant"
+        },
+        {
+          "id": "mediation",
+          "label": "Protection et transmission"
+        },
+        {
+          "id": "bilan",
+          "label": "Projet réajusté"
+        }
+      ],
+      "refs": {
+        "AEPA C1.2.3": "Évaluer un projet d’animation et rédiger un bilan",
+        "AEPA C1.3.2": "Animer des échanges avec les différents acteurs",
+        "AEPA C3.2.1": "Animer des activités socioéducatives et socioculturelles",
+        "AEPA C3.2.2": "Gérer le groupe et les personnes en s’adaptant aux situations rencontrées",
+        "AEPA C3.2.3": "Évaluer et réajuster son action"
+      },
+      "depart": "intro",
+      "noeuds": {
+        "intro": {
+          "type": "scene",
+          "titre": "Les équipes",
+          "texte": "Mercredi, 14 h. Ton projet « Jeux du monde » démarre avec douze enfants de 8 à 10 ans. Tu demandes de former deux équipes. Noa lance à Maël : « Toi, tu joues pas avec nous. » Maël part s’asseoir.",
+          "suite": "d1"
+        },
+        "d1": {
+          "type": "decision",
+          "titre": "Former les équipes",
+          "texte": "Les deux équipes sont presque faites. Maël est assis sur le banc, la tête baissée. Les autres attendent le signal.",
+          "question": "Que fais-tu ?",
+          "indice": "Comment former des équipes sans que personne ne soit choisi en dernier ?",
+          "aRetenir": "La règle du jeu peut prévenir l’exclusion : des équipes tirées au sort, et personne n’est « choisi ».",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je rappelle que tout le monde joue, et je refais les équipes au hasard avec des cartes de couleur.",
+              "qualite": "juste",
+              "retour": "La règle est la même pour tous, et personne n’est désigné. Maël revient sans être montré du doigt.",
+              "consequence": "Maël tire une carte bleue et rejoint son équipe. Noa râle un peu, puis le jeu commence.",
+              "refs": [
+                "AEPA C3.2.1",
+                "AEPA C3.2.2"
+              ],
+              "gain": "inclusion",
+              "suite": "suite_1a"
+            },
+            {
+              "id": "b",
+              "texte": "Je propose à Maël de rejoindre l’autre équipe, sans rien dire au groupe sur ce qui vient de se passer.",
+              "qualite": "partiel",
+              "retour": "Tu lui permets de jouer sans le forcer. Mais rappelle aussi à tous la règle du respect, pour que ça ne recommence pas.",
+              "consequence": "Maël rejoint l’autre équipe, mais personne ne lui passe le ballon. Tu repères les regards.",
+              "refs": [
+                "AEPA C3.2.1",
+                "AEPA C3.2.2"
+              ],
+              "suite": "suite_1b"
+            },
+            {
+              "id": "c",
+              "texte": "Je laisse faire : à cet âge, ils choisissent leurs copains, et Maël finira bien par revenir.",
+              "qualite": "a-revoir",
+              "retour": "Choisir ses copains, oui. Mais laisser un enfant seul sur le banc, c’est accepter qu’il soit exclu de l’activité.",
+              "consequence": "Maël regarde le jeu de loin. Bastien, ton tuteur, finit par aller le chercher.",
+              "refs": [
+                "AEPA C3.2.1",
+                "AEPA C3.2.2"
+              ],
+              "suite": "suite_1b"
+            }
+          ]
+        },
+        "suite_1a": {
+          "type": "scene",
+          "titre": "Le jeu démarre",
+          "texte": "Les équipes sont mélangées. Maël court, marque un point, et sourit pour la première fois.",
+          "suite": "d2"
+        },
+        "suite_1b": {
+          "type": "scene",
+          "titre": "Le jeu démarre",
+          "texte": "Le jeu avance, mais Maël reste en marge. Tu le gardes à l’œil.",
+          "suite": "d2"
+        },
+        "d2": {
+          "type": "decision",
+          "titre": "Écouter",
+          "texte": "Au goûter, Maël s’assoit près de toi : « De toute façon, personne veut de moi. Ils disent que je triche. »",
+          "question": "Que lui réponds-tu ?",
+          "indice": "Il te confie quelque chose de lourd. De quoi a-t-il besoin d’abord ?",
+          "aRetenir": "Écouter sans minimiser, reformuler ce que l’enfant ressent, lui dire ce que tu vas faire.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "« Tu as l’air triste. Tu veux m’en dire plus ? J’en parlerai à l’équipe pour qu’on t’aide. »",
+              "qualite": "juste",
+              "retour": "Tu accueilles ce qu’il ressent, tu l’invites à parler, et tu es honnête sur la suite.",
+              "consequence": "Maël raconte : ça dure depuis la rentrée, toujours avec les mêmes. Tu retiens ses mots.",
+              "refs": [
+                "AEPA C3.2.2"
+              ],
+              "gain": "ecoute",
+              "suite": "suite_2a"
+            },
+            {
+              "id": "b",
+              "texte": "« Je vois que tu es triste. Tu peux rester un moment avec moi. »",
+              "qualite": "partiel",
+              "retour": "Tu accueilles son émotion. Propose-lui aussi de raconter ce qui s’est passé, et dis-lui que tu en parleras à l’équipe.",
+              "consequence": "Maël reste près de toi sans rien dire. Bastien passe : tu lui fais signe que tu dois lui parler.",
+              "refs": [
+                "AEPA C3.2.2"
+              ],
+              "suite": "suite_2b"
+            },
+            {
+              "id": "c",
+              "texte": "Je me lève et je demande à voix haute au groupe : « Qui a dit que Maël trichait ? Je veux un nom. »",
+              "qualite": "a-revoir",
+              "retour": "Tu veux le défendre, mais tu l’exposes devant tout le monde. Ça peut empirer les choses pour lui.",
+              "consequence": "Le silence tombe. Maël devient tout rouge et part aux toilettes. Bastien reprend le groupe.",
+              "refs": [
+                "AEPA C3.2.2"
+              ],
+              "suite": "suite_2b"
+            }
+          ]
+        },
+        "suite_2a": {
+          "type": "scene",
+          "titre": "Tu préviens l’équipe",
+          "texte": "Tu préviens Bastien et la directrice dès maintenant. Vous veillez à ce que Maël puisse jouer sans être de nouveau pris pour cible. Place au deuxième jeu.",
+          "suite": "d3"
+        },
+        "suite_2b": {
+          "type": "scene",
+          "titre": "L’équipe est prévenue",
+          "texte": "Bastien te demande ce que Maël t’a dit. Vous informez la directrice et convenez de protéger Maël. Place au deuxième jeu.",
+          "suite": "d3"
+        },
+        "d3": {
+          "type": "decision",
+          "titre": "Protéger",
+          "texte": "Deuxième jeu. Noa crie : « Il a triché, il a bougé ! » Maël hurle que c’est faux. Le jeu s’arrête, tout le monde regarde.",
+          "question": "Que fais-tu ?",
+          "indice": "Maël t’a parlé de mises à l’écart répétées. Comment arrêter les accusations sans l’exposer ?",
+          "aRetenir": "Face à des mises à l’écart répétées, on protège, on écoute et on transmet. On ne laisse pas les enfants régler seuls la situation.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je mets le jeu en pause, je fais cesser les accusations et j’appelle Bastien.",
+              "qualite": "juste",
+              "retour": "Tu protèges Maël et tu arrêtes le conflit. Les adultes écouteront ensuite chaque enfant, séparément.",
+              "consequence": "Bastien reprend le groupe. La directrice prévoit d’écouter les enfants séparément et de suivre la situation.",
+              "refs": [
+                "AEPA C3.2.2",
+                "AEPA C3.2.3"
+              ],
+              "gain": "mediation",
+              "suite": "suite_3a"
+            },
+            {
+              "id": "b",
+              "texte": "Je mets le jeu en pause et je propose une autre activité avec Bastien.",
+              "qualite": "partiel",
+              "retour": "Cela calme le moment. Il faut aussi transmettre ce qui s’est passé et protéger Maël.",
+              "consequence": "Bastien intervient pour protéger Maël. Vous transmettez les faits à la directrice.",
+              "refs": [
+                "AEPA C3.2.2",
+                "AEPA C3.2.3"
+              ],
+              "suite": "suite_3b"
+            },
+            {
+              "id": "c",
+              "texte": "Je demande à Noa et Maël de régler leur désaccord entre eux, devant le groupe.",
+              "qualite": "a-revoir",
+              "retour": "Maël ne doit pas avoir à se justifier devant les autres. Une mise à l’écart répétée demande l’intervention de l’équipe.",
+              "consequence": "Bastien intervient pour protéger Maël. Vous transmettez les faits à la directrice.",
+              "refs": [
+                "AEPA C3.2.2",
+                "AEPA C3.2.3"
+              ],
+              "suite": "suite_3b"
+            }
+          ]
+        },
+        "suite_3a": {
+          "type": "scene",
+          "titre": "Fin d’après-midi",
+          "texte": "Les parents arrivent. Maël repart en parlant du jeu avec un autre garçon. L’équipe reste attentive.",
+          "quand": "Le soir même",
+          "suite": "d4"
+        },
+        "suite_3b": {
+          "type": "scene",
+          "titre": "Fin d’après-midi",
+          "texte": "Les parents arrivent. Tu as beaucoup de choses à raconter à l’équipe.",
+          "quand": "Le soir même",
+          "suite": "d4"
+        },
+        "d4": {
+          "type": "decision",
+          "titre": "Réajuster",
+          "heure": "18 h",
+          "texte": "18 h, réunion d’équipe avec la directrice. Bastien te demande : « Alors, cette première séance de ton projet ? »",
+          "question": "Que dis-tu à l’équipe ?",
+          "indice": "Qu’as-tu vu et entendu exactement ? Et que changerais-tu dans ton projet ?",
+          "aRetenir": "On transmet des faits et des mots entendus, puis on réajuste son projet : c’est l’évaluation qui fait avancer.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je complète le signalement de cet après-midi avec les faits, et je propose des jeux coopératifs.",
+              "qualite": "juste",
+              "retour": "L’équipe a les faits pour protéger Maël, et ton projet s’adapte à ce que tu as observé.",
+              "consequence": "La directrice note tout et suivra la situation de Maël. Ton projet intègre deux jeux coopératifs la semaine prochaine.",
+              "refs": [
+                "AEPA C1.2.3",
+                "AEPA C1.3.2"
+              ],
+              "gain": "bilan",
+              "suite": "fin_a"
+            },
+            {
+              "id": "b",
+              "texte": "Je propose davantage de jeux coopératifs pour la semaine prochaine.",
+              "qualite": "partiel",
+              "retour": "C’est une adaptation utile. Mais rappelle aussi les faits observés, et vérifie avec l’équipe comment protéger Maël.",
+              "consequence": "Bastien complète : « Maël a été mis de côté plusieurs fois. » La directrice te demande ce que tu as vu.",
+              "refs": [
+                "AEPA C1.2.3",
+                "AEPA C1.3.2"
+              ],
+              "suite": "fin_b"
+            },
+            {
+              "id": "c",
+              "texte": "Je dis que Maël pose problème dans le groupe depuis le début et qu’il faudrait prévenir ses parents.",
+              "qualite": "a-revoir",
+              "retour": "Tu fais porter la faute à l’enfant mis de côté. On décrit des faits, et c’est l’équipe qui décide de prévenir ou non la famille.",
+              "consequence": "La directrice te demande de reprendre avec les faits. Avec Bastien, tu reformules ce que tu as vu et entendu.",
+              "refs": [
+                "AEPA C1.2.3",
+                "AEPA C1.3.2"
+              ],
+              "suite": "fin_b"
+            }
+          ]
+        },
+        "fin_a": {
+          "type": "fin",
+          "icone": "🧩",
+          "titre": "Une place pour chacun",
+          "texte": "Mercredi suivant, Maël participe au jeu coopératif. L’équipe reste attentive à ses relations avec les autres et vérifie régulièrement comment il se sent."
+        },
+        "fin_b": {
+          "type": "fin",
+          "icone": "🤝",
+          "titre": "L’équipe prend le relais",
+          "texte": "La directrice et Bastien suivent la situation de Maël. Avec Bastien, tu as appris à repérer, écouter, protéger et transmettre."
+        }
+      },
+      "aRetenir": "Des règles qui n’excluent personne → écouter sans minimiser → médiation : chacun parle, la règle tranche → transmettre les faits et réajuster son projet."
+    },
+    {
+      "id": "cas-aepa-projet-intergeneration-05",
+      "filiere": "aepa",
+      "icone": "🍰",
+      "titre": "Le goûter des deux âges",
+      "niveau": "terminale",
+      "lieu": "Résidence autonomie · J − 21",
+      "role": "Tu es en stage de terminale. Tu conduis ton projet d’animation, avec l’appui de ta tutrice.",
+      "objectif": "Co-construire un projet avec les publics, le préparer avec une structure partenaire, le réajuster le jour J, l’évaluer à partir de ses objectifs.",
+      "avertissement": "Simulation pédagogique. Un projet intergénérationnel se prépare avec les deux structures : sécurité, accessibilité, encadrement et accord de chaque participant.",
+      "personnage": "👵",
+      "scene": {
+        "decor": "salle-intergeneration",
+        "numero": 1,
+        "heures": [
+          "J − 21",
+          "J − 14",
+          "Jour J, 14 h 30",
+          "Jour J, 15 h",
+          "Jour J, 17 h 15"
+        ],
+        "accroche": "Ton projet : réunir les enfants de l’accueil de loisirs et les résidents, autour d’un goûter. Sur le papier, c’est simple."
+      },
+      "partage": {
+        "gros": "Dix enfants, dix résidents, un goûter.",
+        "bas": "C’est ton projet. Comment faire pour que chacun participe ?",
+        "message": "Tu es en terminale, et tu conduis un projet qui réunit des enfants et des personnes âgées. Tu t’y prends comment ? Joue La Relève, saison 3, épisode 1 :"
+      },
+      "indicateurs": [
+        {
+          "id": "participation",
+          "label": "Projet co-construit"
+        },
+        {
+          "id": "partenariat",
+          "label": "Partenariat préparé"
+        },
+        {
+          "id": "adaptation",
+          "label": "Activité réajustée"
+        },
+        {
+          "id": "evaluation",
+          "label": "Bilan argumenté"
+        }
+      ],
+      "refs": {
+        "AEPA C1.2.1": "Formaliser un projet d’animation",
+        "AEPA C1.2.2": "Conduire un projet d’animation",
+        "AEPA C1.2.3": "Évaluer un projet d’animation et rédiger un bilan",
+        "AEPA C1.3.2": "Animer des échanges avec les différents acteurs",
+        "AEPA C1.3.4": "Concevoir des supports de gestion et d’organisation, utiles au projet d’animation",
+        "AEPA C2.2.2": "Construire « ses » démarches d’animation, adaptées aux objectifs du projet et aux publics, en privilégiant le mode participatif",
+        "AEPA C2.3.2": "Animer des activités mobilisant des techniques participatives et adaptées aux attentes, aux troubles cognitifs et aux capacités motrices de chaque personne",
+        "AEPA C2.3.4": "Gérer une dynamique de groupe tout en associant une gestion individuelle des participants",
+        "AEPA C2.3.6": "Évaluer et réaliser un bilan",
+        "AEPA C3.1.2": "Choisir une démarche pédagogique d’animation adaptée aux objectifs du projet et au public visé",
+        "AEPA C3.2.3": "Évaluer et réajuster son action"
+      },
+      "depart": "intro",
+      "noeuds": {
+        "intro": {
+          "type": "scene",
+          "titre": "Le diagnostic",
+          "texte": "Ton diagnostic est fait : les enfants de l’accueil de loisirs voisin ne connaissent pas les résidents, et plusieurs résidents disent s’ennuyer le mercredi. Avec ta tutrice, Mme Lopez, animatrice de la résidence, tu as fixé deux objectifs : faire une activité ensemble et favoriser les échanges. Tu observeras la participation, les échanges et l’envie de recommencer.",
+          "suite": "d1"
+        },
+        "d1": {
+          "type": "decision",
+          "titre": "Co-construire",
+          "texte": "Tu as une réunion avec quelques résidents, et une autre avec les enfants. Mme Lopez te demande : « Comment vas-tu choisir les activités ? »",
+          "question": "Comment t’y prends-tu ?",
+          "indice": "Un projet « pour » les publics ou « avec » eux ?",
+          "aRetenir": "Co-construire : proposer quelques pistes, faire choisir avec une technique participative, garder la trace des choix.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je présente trois idées illustrées ; chacun choisit en montrant une image ou en le disant.",
+              "qualite": "juste",
+              "retour": "Chacun peut s’exprimer à sa façon, même les plus discrets, et le projet appartient aux deux publics.",
+              "consequence": "Les résidents choisissent la pâtisserie, les enfants aussi. Un projet commun se dessine.",
+              "refs": [
+                "AEPA C1.2.1",
+                "AEPA C2.2.2",
+                "AEPA C3.1.2"
+              ],
+              "gain": "participation",
+              "suite": "suite_1a"
+            },
+            {
+              "id": "b",
+              "texte": "Je demande leur avis aux deux animatrices référentes, qui les connaissent bien, puis je choisis.",
+              "qualite": "partiel",
+              "retour": "Consulter l’équipe est utile. Mais les résidents et les enfants n’ont pas été associés : ce sera ton projet, pas le leur.",
+              "consequence": "Mme Lopez te renvoie la question : « Et eux, qu’est-ce qu’ils en pensent ? » Tu organises un vote rapide.",
+              "refs": [
+                "AEPA C1.2.1",
+                "AEPA C2.2.2",
+                "AEPA C3.1.2"
+              ],
+              "suite": "suite_1b"
+            },
+            {
+              "id": "c",
+              "texte": "Je choisis seul le programme et j’annonce aux participants les activités qu’ils feront.",
+              "qualite": "a-revoir",
+              "retour": "Ton programme est peut-être bon, mais les publics n’ont rien choisi. Un projet d’animation se construit avec eux.",
+              "consequence": "Un résident lâche : « Encore un truc qu’on nous impose. » Mme Lopez te propose de recommencer avec un vote.",
+              "refs": [
+                "AEPA C1.2.1",
+                "AEPA C2.2.2",
+                "AEPA C3.1.2"
+              ],
+              "suite": "suite_1b"
+            }
+          ]
+        },
+        "suite_1a": {
+          "type": "scene",
+          "titre": "Le choix est fait",
+          "texte": "La pâtisserie a gagné, chez les résidents comme chez les enfants. Reste à tout organiser avec l’accueil de loisirs.",
+          "quand": "Une semaine plus tard",
+          "suite": "d2"
+        },
+        "suite_1b": {
+          "type": "scene",
+          "titre": "Le projet prend forme",
+          "texte": "Les publics ont voté : ce sera la pâtisserie. Reste à tout organiser avec l’accueil de loisirs.",
+          "quand": "Une semaine plus tard",
+          "suite": "d2"
+        },
+        "d2": {
+          "type": "decision",
+          "titre": "Préparer avec le partenaire",
+          "texte": "Mme Lopez te signale : trois résidents sont en fauteuil, et la salle prévue est au premier étage. Le directeur de l’accueil de loisirs t’attend pour caler la venue des enfants.",
+          "question": "Comment prépares-tu la journée ?",
+          "indice": "Deux structures, deux équipes, des besoins différents. Qu’est-ce qui doit être décidé et écrit à l’avance ?",
+          "aRetenir": "Avec les équipes, prépare le lieu, les horaires, l’encadrement, l’accessibilité et la sécurité de l’atelier. Vérifie aussi les besoins alimentaires des participants.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je prépare une fiche avec les deux structures : salle, encadrement, sécurité, besoins alimentaires.",
+              "qualite": "juste",
+              "retour": "Les responsables vérifient allergies, PAI, régimes, textures adaptées et accessibilité, puis valident.",
+              "consequence": "Le directeur valide la fiche. Mme Lopez réserve la salle du rez-de-chaussée.",
+              "refs": [
+                "AEPA C1.2.2",
+                "AEPA C1.3.2",
+                "AEPA C1.3.4"
+              ],
+              "gain": "partenariat",
+              "suite": "suite_2a"
+            },
+            {
+              "id": "b",
+              "texte": "On se met d’accord à l’oral avec chacun des deux responsables, et on ajustera le jour même.",
+              "qualite": "partiel",
+              "retour": "Le contact est pris, c’est bien. Mais sans écrit, chacun repart avec sa propre version, et les imprévus s’accumulent le jour J.",
+              "consequence": "La veille, le directeur t’appelle : il croyait venir à 15 h, pas à 14 h 30. Tu rédiges une fiche en urgence.",
+              "refs": [
+                "AEPA C1.2.2",
+                "AEPA C1.3.2",
+                "AEPA C1.3.4"
+              ],
+              "suite": "suite_2b"
+            },
+            {
+              "id": "c",
+              "texte": "Je garde la salle du premier étage, sans vérifier que tous pourront y accéder et en sortir.",
+              "qualite": "a-revoir",
+              "retour": "Un ascenseur ne suffit pas. Les responsables doivent vérifier l’accès et les conditions d’évacuation pour tous.",
+              "consequence": "Mme Lopez t’alerte : l’ascenseur ne prend qu’un fauteuil à la fois, et il faut prévoir l’évacuation. Tu changes de salle.",
+              "refs": [
+                "AEPA C1.2.2",
+                "AEPA C1.3.2",
+                "AEPA C1.3.4"
+              ],
+              "suite": "suite_2b"
+            }
+          ]
+        },
+        "suite_2a": {
+          "type": "scene",
+          "titre": "Tout est prêt",
+          "texte": "Salle accessible, horaires calés, recettes et besoins alimentaires validés par les équipes. Les adultes référents s’occupent du four. Les enfants arrivent à 14 h 30.",
+          "quand": "Le jour J",
+          "suite": "d3"
+        },
+        "suite_2b": {
+          "type": "scene",
+          "titre": "Tout est enfin prêt",
+          "texte": "Après quelques ajustements, tout est calé : recettes et besoins alimentaires validés, four confié aux adultes référents. Les enfants arrivent à 14 h 30.",
+          "quand": "Le jour J",
+          "suite": "d3"
+        },
+        "d3": {
+          "type": "decision",
+          "titre": "Réajuster",
+          "texte": "Jour J. Les enfants sont excités, le bruit monte. M. Duval, 88 ans, se lève : « C’est trop pour moi, je remonte. » Deux autres résidents décrochent.",
+          "question": "Que fais-tu ?",
+          "indice": "Ton activité doit marcher pour les deux publics. Qu’est-ce qui peut baisser le bruit et recréer des liens ?",
+          "aRetenir": "Réajuster en direct : observer, changer l’organisation, proposer sans retenir de force.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je propose des binômes enfant-résident volontaires, et un coin calme à qui veut une pause.",
+              "qualite": "juste",
+              "retour": "Les petits groupes font baisser le bruit et créent des échanges, et M. Duval garde le choix de rester ou non.",
+              "consequence": "La salle s’apaise. M. Duval reste finalement, avec Inaya, 9 ans, qui lui lit la recette.",
+              "refs": [
+                "AEPA C2.3.2",
+                "AEPA C2.3.4",
+                "AEPA C3.2.3"
+              ],
+              "gain": "adaptation",
+              "suite": "suite_3a"
+            },
+            {
+              "id": "b",
+              "texte": "Je demande aux enfants de parler moins fort, et je continue l’activité exactement comme prévu.",
+              "qualite": "partiel",
+              "retour": "Demander le calme peut aider un moment. Mais l’organisation reste la même, et le bruit remonte vite.",
+              "consequence": "Cinq minutes plus tard, le bruit est revenu. M. Duval regagne sa chambre. Tu formes des binômes.",
+              "refs": [
+                "AEPA C2.3.2",
+                "AEPA C2.3.4",
+                "AEPA C3.2.3"
+              ],
+              "suite": "suite_3b"
+            },
+            {
+              "id": "c",
+              "texte": "Je poursuis l’atelier sans prévenir ma tutrice du malaise de M. Duval, ni rien changer pour les autres.",
+              "qualite": "a-revoir",
+              "retour": "M. Duval est libre de partir. Mais informe ta tutrice si une aide est nécessaire, et adapte l’organisation pour les autres.",
+              "consequence": "Deux autres résidents se lèvent à leur tour. Mme Lopez te fait signe : il faut changer d’organisation.",
+              "refs": [
+                "AEPA C2.3.2",
+                "AEPA C2.3.4",
+                "AEPA C3.2.3"
+              ],
+              "suite": "suite_3b"
+            }
+          ]
+        },
+        "suite_3a": {
+          "type": "scene",
+          "titre": "Les mains dans la farine",
+          "texte": "Les binômes travaillent. Les gâteaux sortent du four, la salle sent le chocolat.",
+          "suite": "d4"
+        },
+        "suite_3b": {
+          "type": "scene",
+          "titre": "Les gâteaux cuisent",
+          "texte": "L’atelier va au bout. Les gâteaux sortent du four, la salle sent le chocolat.",
+          "suite": "d4"
+        },
+        "d4": {
+          "type": "decision",
+          "titre": "Évaluer",
+          "heure": "Jour J, 17 h",
+          "texte": "17 h. Les gâteaux sont partagés, les enfants sont repartis. Mme Lopez te tend le dossier de ton projet : « Ton bilan ? »",
+          "question": "Comment fais-tu ton bilan ?",
+          "indice": "Tes objectifs de départ, les indicateurs prévus, ce que tu as observé et recueilli.",
+          "aRetenir": "Évaluer, c’est comparer ce qu’on a obtenu à ses objectifs, avec des indicateurs et l’avis des publics, puis proposer une suite.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je compare mes objectifs aux indicateurs prévus et à l’avis des publics, puis je propose une suite.",
+              "qualite": "juste",
+              "retour": "Ton bilan s’appuie sur des preuves et sur la parole des publics. Il permet de décider de la suite.",
+              "consequence": "Mme Lopez et le directeur décident de renouveler le goûter chaque mois. Ton bilan servira de modèle.",
+              "refs": [
+                "AEPA C1.2.3",
+                "AEPA C2.3.6",
+                "AEPA C3.2.3"
+              ],
+              "gain": "evaluation",
+              "suite": "fin_a"
+            },
+            {
+              "id": "b",
+              "texte": "Je décris les activités réalisées et je note les moments où chacun a participé.",
+              "qualite": "partiel",
+              "retour": "Ces observations sont utiles, mais elles doivent être reliées à tes objectifs et aux indicateurs prévus.",
+              "consequence": "Mme Lopez te demande : « Et tes objectifs de départ ? » Tu reprends tes indicateurs un par un.",
+              "refs": [
+                "AEPA C1.2.3",
+                "AEPA C2.3.6",
+                "AEPA C3.2.3"
+              ],
+              "suite": "fin_b"
+            },
+            {
+              "id": "c",
+              "texte": "Je conclus que le projet a réussi, puisque personne ne s’est plaint, ni pendant ni après le goûter.",
+              "qualite": "a-revoir",
+              "retour": "L’absence de plainte ne prouve rien : plusieurs résidents ont été gênés par le bruit, et tu n’as pas demandé l’avis des publics.",
+              "consequence": "Mme Lopez te rappelle que plusieurs résidents ont été gênés par le bruit. Vous recueillez ensemble l’avis des participants.",
+              "refs": [
+                "AEPA C1.2.3",
+                "AEPA C2.3.6",
+                "AEPA C3.2.3"
+              ],
+              "suite": "fin_b"
+            }
+          ]
+        },
+        "fin_a": {
+          "type": "fin",
+          "icone": "🍰",
+          "titre": "À dans un mois !",
+          "texte": "Les enfants demandent quand ils reviendront. Le projet continue, porté par les deux structures, et par les publics qui l’ont choisi."
+        },
+        "fin_b": {
+          "type": "fin",
+          "icone": "🤝",
+          "titre": "Mme Lopez te guide",
+          "texte": "Le goûter a eu lieu. Avec Mme Lopez, tu reprends ce qui fait un projet solide : co-construire, écrire avec le partenaire, réajuster, évaluer."
+        }
+      },
+      "aRetenir": "Co-construire avec les publics → écrire avec le partenaire qui fait quoi → réajuster en direct → évaluer à partir des objectifs et de l’avis des publics."
+    },
+    {
+      "id": "cas-assp-toilette-06",
+      "filiere": "assp",
+      "icone": "🛁",
+      "titre": "Pas la douche, pas aujourd’hui",
+      "niveau": "terminale",
+      "lieu": "EHPAD · 8 h",
+      "role": "Tu es en stage de terminale. Ce matin, tu prends en charge les soins d’hygiène de M. Garnier. Yasmine, aide-soignante et ta tutrice, valide et supervise.",
+      "objectif": "Respecter un refus et en chercher la raison, adapter le soin d’hygiène, repérer un risque pour la peau et alerter, proposer un ajustement du projet personnalisé.",
+      "avertissement": "Simulation pédagogique. En situation réelle, suis le plan de soins et les protocoles de l’établissement. Tu observes la peau, tu participes à la prévention des escarres et tu alertes l’équipe soignante. Tu ne poses pas de diagnostic.",
+      "personnage": "👴",
+      "scene": {
+        "decor": "chambre-toilette",
+        "numero": 2,
+        "heures": [
+          "8 h",
+          "8 h 05",
+          "8 h 30",
+          "8 h 50",
+          "14 h 15"
+        ],
+        "accroche": "La douche de M. Garnier est prévue ce matin. Il tire la couverture jusqu’au menton : « Pas aujourd’hui. » Et le planning, lui, n’attend pas."
+      },
+      "partage": {
+        "gros": "« Pas la douche. Pas aujourd’hui. »",
+        "bas": "Sa douche est prévue ce matin. Tu fais quoi ?",
+        "message": "Tu es en stage de terminale en EHPAD, et un monsieur refuse la douche prévue ce matin. Tu fais quoi ? Joue La Relève, saison 3, épisode 2 :"
+      },
+      "indicateurs": [
+        {
+          "id": "consentement",
+          "label": "Refus respecté"
+        },
+        {
+          "id": "adaptation",
+          "label": "Soin adapté"
+        },
+        {
+          "id": "vigilance",
+          "label": "Alerte sur la peau"
+        },
+        {
+          "id": "projet",
+          "label": "Proposition argumentée"
+        }
+      ],
+      "refs": {
+        "ASSP 1.0": "Adopter une posture professionnelle adaptée",
+        "ASSP 1.1.2": "Créer une situation d’échange, favoriser le dialogue, l’expression de la personne, la coopération de la famille et l’entourage",
+        "ASSP 1.1.5": "Adapter sa réponse en fonction des attitudes et comportements de la ou des personnes, en fonction de différentes situations dont situation de conflit",
+        "ASSP 1.2.8": "Participer au suivi, à l’évaluation et au réajustement du projet individualisé, du projet de vie",
+        "ASSP 2.1.3": "Réaliser des soins d’hygiène corporelle de l’adulte, en fonction du degré d’autonomie",
+        "ASSP 2.2.1": "Observer la personne : conscience, respiration, douleur, état cutané, phanères, selles, urines, expectorations",
+        "ASSP 3.2.1": "Recenser et prioriser les informations à transmettre",
+        "ASSP 3.2.2": "Formaliser les données, les informations recueillies",
+        "ASSP 3.2.3": "Transmettre l’information aux destinataires concernés, à l’oral ou à l’écrit"
+      },
+      "depart": "intro",
+      "noeuds": {
+        "intro": {
+          "type": "scene",
+          "titre": "La douche du mardi",
+          "texte": "Le plan de soins prévoit la douche de M. Garnier, 87 ans, le mardi matin. Il marche avec un déambulateur et fait encore beaucoup de choses seul. Yasmine te confie son accompagnement et reste à proximité pour te superviser. Tu frappes, tu attends sa réponse, puis tu entres. Il tire la couverture jusqu’au menton : « Pas la douche. Pas aujourd’hui. »",
+          "suite": "d1"
+        },
+        "d1": {
+          "type": "decision",
+          "titre": "Écouter",
+          "texte": "M. Garnier détourne la tête. Dans le couloir, une collègue rappelle que le petit déjeuner passe à 9 h.",
+          "question": "Que fais-tu ?",
+          "indice": "Un refus a souvent une raison. Et c’est à lui de décider pour son corps.",
+          "aRetenir": "Un refus se respecte. On ne force pas : on cherche la raison avec la personne, puis une autre solution.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je respecte son refus, je m’assois à sa hauteur et je lui demande ce qui le gêne ce matin.",
+              "qualite": "juste",
+              "retour": "Tu respectes son choix et tu ouvres le dialogue. C’est souvent comme ça qu’on comprend un refus.",
+              "consequence": "Il finit par lâcher : « La dernière fois, la salle de bain était glacée. Et la porte est restée ouverte pendant que j’étais tout nu. » Il a eu froid, et il a eu honte.",
+              "refs": [
+                "ASSP 1.0",
+                "ASSP 1.1.2",
+                "ASSP 1.1.5"
+              ],
+              "gain": "consentement",
+              "suite": "suite_1a"
+            },
+            {
+              "id": "b",
+              "texte": "Je respecte son refus, je le note, et je reviendrai lui proposer la douche un peu plus tard.",
+              "qualite": "partiel",
+              "retour": "Tu respectes son choix, c’est bien. Mais sans savoir pourquoi il refuse, tu risques le même refus tout à l’heure.",
+              "consequence": "À 8 h 20, même refus. Yasmine t’encourage à lui demander ce qui le gêne. Il raconte : la dernière fois, la salle de bain était glacée et la porte est restée ouverte.",
+              "refs": [
+                "ASSP 1.0",
+                "ASSP 1.1.2",
+                "ASSP 1.1.5"
+              ],
+              "suite": "suite_1b"
+            },
+            {
+              "id": "c",
+              "texte": "Je lui explique gentiment que sa douche est prévue le mardi, et qu’il faut s’y tenir pour l’hygiène.",
+              "qualite": "a-revoir",
+              "retour": "Le planning ne passe pas avant la personne. Insister sur la règle ne respecte pas son consentement, et peut le braquer.",
+              "consequence": "M. Garnier se fâche : « Je ne suis pas un numéro ! » Yasmine vient s’asseoir près de lui. Il finit par dire que la dernière fois, il a eu froid et honte pendant la douche.",
+              "refs": [
+                "ASSP 1.0",
+                "ASSP 1.1.2",
+                "ASSP 1.1.5"
+              ],
+              "suite": "suite_1b"
+            }
+          ]
+        },
+        "suite_1a": {
+          "type": "scene",
+          "titre": "Ce qui le gêne",
+          "texte": "Tu remercies M. Garnier de te l’avoir dit, et tu le dis à Yasmine. Elle prend au sérieux ce qu’il a vécu et transmet les faits selon les procédures de l’établissement, pour que cela ne se reproduise pas. Reste à trouver une solution avec lui.",
+          "suite": "d2"
+        },
+        "suite_1b": {
+          "type": "scene",
+          "titre": "Une raison",
+          "texte": "Maintenant, tu sais pourquoi il refuse. Yasmine prend au sérieux ce qu’il a vécu : elle transmet les faits selon les procédures de l’établissement, pour que cela ne se reproduise pas. Elle te laisse chercher une solution avec lui.",
+          "suite": "d2"
+        },
+        "d2": {
+          "type": "decision",
+          "titre": "Adapter",
+          "texte": "Yasmine est d’accord : la douche peut attendre, on en reparlera avec lui. Mais M. Garnier a transpiré cette nuit et voudrait au moins se rafraîchir.",
+          "question": "Que lui proposes-tu ?",
+          "indice": "Il fait encore beaucoup seul. Et qu’est-ce qui l’a gêné la dernière fois ?",
+          "aRetenir": "Adapter un soin d’hygiène : une pièce chauffée, l’intimité préservée, la personne fait ce qu’elle peut, on l’aide pour le reste.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je lui propose une toilette au lavabo, porte fermée et pièce chauffée. Il fait seul ce qu’il peut.",
+              "qualite": "juste",
+              "retour": "Tu respectes son intimité et son autonomie, et tu réponds à ce qui l’a gêné la dernière fois.",
+              "consequence": "M. Garnier accepte. Tu fais l’hygiène des mains, puis tu l’installes en sécurité, assis au lavabo. Il se lave seul le visage, le torse et les bras. Tu l’aides pour le reste. « Là, c’est mieux. »",
+              "refs": [
+                "ASSP 1.0",
+                "ASSP 1.1.2",
+                "ASSP 2.1.3"
+              ],
+              "gain": "adaptation",
+              "suite": "suite_2a"
+            },
+            {
+              "id": "b",
+              "texte": "Je lui propose de reporter la douche à cet après-midi, dans une salle chauffée et porte fermée, s’il en a envie.",
+              "qualite": "partiel",
+              "retour": "Tu as entendu le problème du froid. Mais il voulait se rafraîchir maintenant, et rien ne dit qu’il sera d’accord cet après-midi.",
+              "consequence": "M. Garnier hésite : « Cet après-midi, ma fille vient me voir. » Yasmine te suggère de lui proposer plutôt une toilette au lavabo, tout de suite.",
+              "refs": [
+                "ASSP 1.0",
+                "ASSP 1.1.2",
+                "ASSP 2.1.3"
+              ],
+              "suite": "suite_2b"
+            },
+            {
+              "id": "c",
+              "texte": "Je lui propose une toilette complète au lit, que je fais moi-même : ce sera plus rapide pour tout le monde.",
+              "qualite": "a-revoir",
+              "retour": "M. Garnier peut se lever et participer à sa toilette. Tout faire à sa place sans nécessité ne respecte pas son autonomie.",
+              "consequence": "M. Garnier proteste : « Je sais encore me laver, quand même ! » Yasmine reprend avec toi : il peut faire beaucoup seul, au lavabo.",
+              "refs": [
+                "ASSP 1.0",
+                "ASSP 1.1.2",
+                "ASSP 2.1.3"
+              ],
+              "suite": "suite_2b"
+            }
+          ]
+        },
+        "suite_2a": {
+          "type": "scene",
+          "titre": "Au lavabo",
+          "texte": "La toilette se passe bien. Au moment de l’habiller, tu remarques une rougeur en bas de son dos. Le soin fini, tu referas l’hygiène des mains.",
+          "suite": "d3"
+        },
+        "suite_2b": {
+          "type": "scene",
+          "titre": "Au lavabo",
+          "texte": "Avec Yasmine, M. Garnier fait sa toilette au lavabo, porte fermée. Au moment de l’habiller, tu remarques une rougeur en bas de son dos. Le soin fini, tu referas l’hygiène des mains.",
+          "suite": "d3"
+        },
+        "d3": {
+          "type": "decision",
+          "titre": "Observer",
+          "texte": "La rougeur est au niveau du sacrum, en bas du dos, là où il appuie quand il est assis. Elle est toujours là après vingt minutes debout. M. Garnier dit qu’il passe de longues heures dans son fauteuil.",
+          "question": "Que fais-tu ?",
+          "indice": "Cette zone supporte souvent le poids de son corps.",
+          "aRetenir": "Une rougeur persistante sur une zone d’appui doit être signalée rapidement. On ne masse pas, on ne frotte pas et on évite la pression sur cette zone.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "J’évite l’appui sur la rougeur et j’alerte aussitôt Yasmine en précisant où elle se trouve.",
+              "qualite": "juste",
+              "retour": "Tu protèges la zone et tu transmets une observation précise, sans poser de diagnostic.",
+              "consequence": "Yasmine appelle Claire, l’infirmière. Claire évalue la peau et adapte les mesures de prévention.",
+              "refs": [
+                "ASSP 2.2.1",
+                "ASSP 3.2.1",
+                "ASSP 3.2.3"
+              ],
+              "gain": "vigilance",
+              "suite": "suite_3a"
+            },
+            {
+              "id": "b",
+              "texte": "J’évite l’appui sur la rougeur et je demande aussitôt à Yasmine de venir voir M. Garnier.",
+              "qualite": "partiel",
+              "retour": "Tu agis sans danger. Mais précise dès ton alerte ce que tu as observé et où se trouve la rougeur.",
+              "consequence": "Yasmine vient tout de suite, observe la rougeur et prévient Claire, l’infirmière.",
+              "refs": [
+                "ASSP 2.2.1",
+                "ASSP 3.2.1",
+                "ASSP 3.2.3"
+              ],
+              "suite": "suite_3b"
+            },
+            {
+              "id": "c",
+              "texte": "Je masse doucement la rougeur avec une crème, pour améliorer la circulation, puis je l’habille.",
+              "qualite": "a-revoir",
+              "retour": "Il ne faut pas masser une zone d’appui rouge : cela peut aggraver la lésion. Il faut éviter la pression et alerter l’équipe soignante.",
+              "consequence": "Yasmine t’arrête avant le massage. Elle aide M. Garnier à s’installer sans appui sur la zone rouge et appelle Claire, l’infirmière.",
+              "refs": [
+                "ASSP 2.2.1",
+                "ASSP 3.2.1",
+                "ASSP 3.2.3"
+              ],
+              "suite": "suite_3b"
+            }
+          ]
+        },
+        "suite_3a": {
+          "type": "scene",
+          "titre": "Les transmissions",
+          "quand": "Le même jour",
+          "heure": "14 h",
+          "texte": "Claire a évalué la rougeur. Avec Yasmine, tu as noté sur le support du service où elle se trouve, l’heure de l’observation et ce qui a été fait. À 14 h, l’équipe se réunit pour les transmissions. Yasmine, référente du projet personnalisé de M. Garnier, te laisse la parole.",
+          "suite": "d4"
+        },
+        "suite_3b": {
+          "type": "scene",
+          "titre": "Les transmissions",
+          "quand": "Le même jour",
+          "heure": "14 h",
+          "texte": "Claire a évalué la rougeur. Avec Yasmine, tu as noté sur le support du service où elle se trouve, l’heure de l’observation et ce qui a été fait. À 14 h, aux transmissions, Yasmine, référente du projet personnalisé de M. Garnier, te laisse la parole.",
+          "suite": "d4"
+        },
+        "d4": {
+          "type": "decision",
+          "titre": "Proposer",
+          "heure": "14 h",
+          "texte": "Yasmine : « D’après ta matinée, qu’est-ce que tu proposes de changer pour M. Garnier ? »",
+          "question": "Que dis-tu à l’équipe ?",
+          "indice": "Ce qu’il a dit, ce que tu as vu, et ce qu’il souhaite, lui.",
+          "aRetenir": "On propose un ajustement à partir des faits et des souhaits de la personne. L’équipe décide, avec son accord.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je transmets les raisons du refus et la rougeur, puis je propose de revoir sa douche avec lui.",
+              "qualite": "juste",
+              "retour": "Ta proposition part des faits et de ce qu’il souhaite. L’équipe peut ajuster son projet personnalisé avec lui.",
+              "consequence": "L’équipe retient une piste : douche en fin de matinée, salle chauffée, intimité préservée, et il garde son autonomie. Yasmine en discutera avec M. Garnier avant tout changement.",
+              "refs": [
+                "ASSP 1.2.8",
+                "ASSP 3.2.1",
+                "ASSP 3.2.2",
+                "ASSP 3.2.3"
+              ],
+              "gain": "projet",
+              "suite": "fin_a"
+            },
+            {
+              "id": "b",
+              "texte": "Je propose que sa douche passe en fin de matinée, dans une salle chauffée, parce qu’il a eu froid.",
+              "qualite": "partiel",
+              "retour": "Ta proposition est utile et s’appuie sur un fait. Mais il manque la rougeur, et l’avis de M. Garnier : c’est lui qui doit être d’accord.",
+              "consequence": "Claire ajoute ce qu’elle a noté sur sa peau. Yasmine propose d’en parler avec M. Garnier avant de changer son projet.",
+              "refs": [
+                "ASSP 1.2.8",
+                "ASSP 3.2.1",
+                "ASSP 3.2.2",
+                "ASSP 3.2.3"
+              ],
+              "suite": "fin_b"
+            },
+            {
+              "id": "c",
+              "texte": "Je dis qu’il est un peu difficile le matin, et qu’il vaudrait mieux le mettre en dernier pour les douches.",
+              "qualite": "a-revoir",
+              "retour": "« Difficile » est un jugement, pas un fait. Et changer son heure sans lui demander ne respecte pas son choix.",
+              "consequence": "Yasmine te demande : « Difficile, c’est-à-dire ? » Tu reprends les faits : le froid, la porte ouverte, la rougeur. L’équipe en parlera avec lui.",
+              "refs": [
+                "ASSP 1.2.8",
+                "ASSP 3.2.1",
+                "ASSP 3.2.2",
+                "ASSP 3.2.3"
+              ],
+              "suite": "fin_b"
+            }
+          ]
+        },
+        "fin_a": {
+          "type": "fin",
+          "icone": "🛁",
+          "titre": "Mardi suivant",
+          "texte": "Mardi suivant, M. Garnier prend sa douche à 11 h, dans une salle chauffée, porte fermée : il a donné son accord pour ce nouvel horaire. Il se lave seul en grande partie. L’équipe surveille sa peau chaque jour."
+        },
+        "fin_b": {
+          "type": "fin",
+          "icone": "🤝",
+          "titre": "Yasmine te guide",
+          "texte": "Les transmissions sont terminées. Avec Yasmine, tu reprends ce qui fait un bon accompagnement : écouter le refus, adapter le soin, observer la peau, proposer avec la personne."
+        }
+      },
+      "aRetenir": "Respecter le refus et en chercher la raison → adapter le soin avec la personne → rougeur qui persiste sur une zone d’appui : éviter la pression, ne pas masser, alerter → proposer à partir des faits et de son avis."
+    },
+    {
+      "id": "cas-aepa-conseil-enfants-06",
+      "filiere": "aepa",
+      "icone": "🗳️",
+      "titre": "Une piscine dans la cour ?",
+      "niveau": "terminale",
+      "lieu": "Accueil de loisirs · mercredi, 10 h",
+      "role": "Tu es en stage de terminale. Tu animes le conseil d’enfants de l’accueil de loisirs, avec l’appui de Malik, animateur et ton tuteur.",
+      "objectif": "Faire participer tous les enfants, construire avec eux un projet possible, informer les familles et le partenaire, évaluer avec les enfants.",
+      "avertissement": "Simulation pédagogique. En situation réelle, un projet choisi par les enfants s’inscrit dans le projet pédagogique de la structure : la direction valide le budget, la sécurité et l’information aux familles.",
+      "personnage": "🧒",
+      "scene": {
+        "decor": "conseil-enfants",
+        "numero": 2,
+        "heures": [
+          "Mercredi 10 h",
+          "10 h 30",
+          "Mercredi suivant",
+          "Jour J, 16 h 30",
+          "Jour J, 17 h"
+        ],
+        "accroche": "Tu animes le conseil d’enfants. L’idée qui l’emporte : une piscine dans la cour. Le budget : 300 euros."
+      },
+      "partage": {
+        "gros": "Le conseil d’enfants a voté : une piscine.",
+        "bas": "Budget : 300 euros. Tu leur dis quoi ?",
+        "message": "Tu es en stage de terminale dans un accueil de loisirs, et le conseil d’enfants vote pour une piscine, avec 300 euros de budget. Tu leur dis quoi ? Joue La Relève, saison 3, épisode 2 :"
+      },
+      "indicateurs": [
+        {
+          "id": "participation",
+          "label": "Tous les avis recueillis"
+        },
+        {
+          "id": "projet",
+          "label": "Projet construit avec eux"
+        },
+        {
+          "id": "communication",
+          "label": "Familles et partenaire informés"
+        },
+        {
+          "id": "evaluation",
+          "label": "Bilan avec les enfants"
+        }
+      ],
+      "refs": {
+        "AEPA C1.2.1": "Formaliser un projet d’animation",
+        "AEPA C1.2.2": "Conduire un projet d’animation",
+        "AEPA C1.2.3": "Évaluer un projet d’animation et rédiger un bilan",
+        "AEPA C1.3.1": "Rédiger des écrits professionnels",
+        "AEPA C1.3.2": "Animer des échanges avec les différents acteurs",
+        "AEPA C3.1.2": "Choisir une démarche pédagogique d’animation adaptée aux objectifs du projet et au public visé",
+        "AEPA C3.1.3": "Accompagner les publics dans leurs projets",
+        "AEPA C3.2.2": "Gérer le groupe et les personnes en s’adaptant aux situations rencontrées",
+        "AEPA C3.2.3": "Évaluer et réajuster son action",
+        "AEPA S3.2 C3": "Savoir associé : techniques de communication adaptées au public en situation d’animation"
+      },
+      "depart": "intro",
+      "noeuds": {
+        "intro": {
+          "type": "scene",
+          "titre": "Le conseil d’enfants",
+          "texte": "Mercredi, 10 h. Une fois par mois, l’accueil de loisirs réunit son conseil d’enfants : dix enfants de 6 à 11 ans, élus par les autres. Ce matin, c’est toi qui l’animes, avec Malik. Il faut choisir le projet de fin juin. Budget : 300 euros. Dès la première minute, Enzo crie : « Une piscine ! » Quatre enfants applaudissent.",
+          "suite": "d1"
+        },
+        "d1": {
+          "type": "decision",
+          "titre": "Donner la parole",
+          "texte": "Enzo et ses copains parlent fort. Trois enfants, dont Inaya, 6 ans, n’ont encore rien dit. Malik te laisse mener.",
+          "question": "Comment recueilles-tu les idées ?",
+          "indice": "Les plus jeunes et les plus timides ont aussi des idées. Comment les faire venir sans les forcer ?",
+          "aRetenir": "Faire participer, c’est donner à chacun un moyen de s’exprimer : le dessin, l’écrit, le vote. Pas seulement la parole des plus bruyants.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Chacun dessine ou écrit son idée sur un papier, on les affiche, et chacun la présente s’il le souhaite.",
+              "qualite": "juste",
+              "retour": "Chaque enfant a un moyen de s’exprimer, même sans parler devant le groupe.",
+              "consequence": "Inaya dessine une cabane, Lou des jeux d’eau, Enzo une piscine. Au mur, il y a maintenant neuf idées.",
+              "refs": [
+                "AEPA C3.1.2",
+                "AEPA C3.2.2",
+                "AEPA S3.2 C3"
+              ],
+              "gain": "participation",
+              "suite": "suite_1a"
+            },
+            {
+              "id": "b",
+              "texte": "Je fais un tour de table : chacun donne son idée à voix haute, et ceux qui ne veulent pas parler passent.",
+              "qualite": "partiel",
+              "retour": "Chacun peut parler, c’est un bon début. Mais les plus timides risquent de passer leur tour : prévois aussi un moyen sans prise de parole.",
+              "consequence": "Deux enfants passent leur tour. Malik propose qu’ils dessinent leur idée. Au mur, il y a maintenant neuf idées.",
+              "refs": [
+                "AEPA C3.1.2",
+                "AEPA C3.2.2",
+                "AEPA S3.2 C3"
+              ],
+              "suite": "suite_1b"
+            },
+            {
+              "id": "c",
+              "texte": "Je garde l’idée de la piscine, puisque plusieurs enfants applaudissent, et on passe tout de suite à l’organisation.",
+              "qualite": "a-revoir",
+              "retour": "Les applaudissements de quelques-uns ne sont pas l’avis de tous. Trois enfants n’ont pas pu s’exprimer.",
+              "consequence": "Malik t’arrête : « Et Inaya, elle en pense quoi ? » Vous reprenez : chaque enfant dessine son idée. Au mur, il y a maintenant neuf idées.",
+              "refs": [
+                "AEPA C3.1.2",
+                "AEPA C3.2.2",
+                "AEPA S3.2 C3"
+              ],
+              "suite": "suite_1b"
+            }
+          ]
+        },
+        "suite_1a": {
+          "type": "scene",
+          "titre": "Le vote",
+          "texte": "Chaque enfant colle trois gommettes sur ses idées préférées. Résultat : la piscine arrive en tête, juste devant les jeux d’eau.",
+          "suite": "d2"
+        },
+        "suite_1b": {
+          "type": "scene",
+          "titre": "Le vote",
+          "texte": "Les enfants votent avec des gommettes. La piscine arrive en tête, juste devant les jeux d’eau.",
+          "suite": "d2"
+        },
+        "d2": {
+          "type": "decision",
+          "titre": "Les contraintes",
+          "texte": "Enzo saute de joie. Mais tu le sais : avec 300 euros, une piscine n’est pas possible, et la directrice n’acceptera aucun bassin dans la cour, pour la sécurité.",
+          "question": "Que dis-tu au conseil ?",
+          "indice": "Qu’est-ce qui leur plaît, dans l’idée d’une piscine ?",
+          "aRetenir": "On explique les contraintes avec des mots simples, puis on cherche avec les enfants ce qui est possible. Le projet reste le leur.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "J’explique les contraintes simplement, puis je leur demande ce qu’ils aiment dans l’idée d’une piscine.",
+              "qualite": "juste",
+              "retour": "Tu es honnête sur les limites, et tu cherches avec eux ce qui compte vraiment. Le projet reste le leur.",
+              "consequence": "« L’eau ! S’arroser ! Avoir moins chaud ! » Avec les jeux d’eau, arrivés deuxièmes, le conseil invente une grande journée jeux d’eau dans la cour.",
+              "refs": [
+                "AEPA C1.2.1",
+                "AEPA C3.1.2",
+                "AEPA C3.1.3",
+                "AEPA S3.2 C3"
+              ],
+              "gain": "projet",
+              "suite": "suite_2a"
+            },
+            {
+              "id": "b",
+              "texte": "Je leur dis que la piscine n’est pas possible, et je leur propose de choisir entre les deux idées suivantes.",
+              "qualite": "partiel",
+              "retour": "Tu es honnête et tu respectes le vote. Mais tu n’as pas cherché ce qui leur plaisait dans la piscine : certains se sentent mis de côté.",
+              "consequence": "Enzo boude. Malik te souffle de demander ce qui leur plaisait dans la piscine. « S’arroser ! » Le conseil choisit une journée jeux d’eau dans la cour.",
+              "refs": [
+                "AEPA C1.2.1",
+                "AEPA C3.1.2",
+                "AEPA C3.1.3",
+                "AEPA S3.2 C3"
+              ],
+              "suite": "suite_2b"
+            },
+            {
+              "id": "c",
+              "texte": "Je ne veux pas les décevoir : je leur dis que c’est noté, et qu’on en reparlera avec la directrice.",
+              "qualite": "a-revoir",
+              "retour": "Laisser croire que c’est possible, c’est préparer une grosse déception. Les enfants ont droit à une réponse claire.",
+              "consequence": "Malik t’arrête après la séance : il faut leur dire la vérité. Vous expliquez ensemble les contraintes, et le conseil choisit une journée jeux d’eau.",
+              "refs": [
+                "AEPA C1.2.1",
+                "AEPA C3.1.2",
+                "AEPA C3.1.3",
+                "AEPA S3.2 C3"
+              ],
+              "suite": "suite_2b"
+            }
+          ]
+        },
+        "suite_2a": {
+          "type": "scene",
+          "titre": "Le projet prend forme",
+          "quand": "Une semaine plus tard",
+          "texte": "Avec les enfants et Malik, tu prépares la fiche projet : objectifs, jeux, matériel, budget et règles de sécurité. Inaya propose des jeux avec des éponges. Mme Benali, la directrice, valide la fiche : une journée jeux d’eau le dernier mercredi de juin, avec le matériel prêté par la ludothèque du quartier.",
+          "suite": "d3"
+        },
+        "suite_2b": {
+          "type": "scene",
+          "titre": "Le projet est validé",
+          "quand": "Une semaine plus tard",
+          "texte": "Avec Malik et les enfants, tu rédiges la fiche projet : objectifs, jeux, matériel, budget et règles de sécurité. Inaya propose des jeux avec des éponges. Mme Benali, la directrice, valide la journée jeux d’eau du dernier mercredi de juin. La ludothèque du quartier prêtera le matériel.",
+          "suite": "d3"
+        },
+        "d3": {
+          "type": "decision",
+          "titre": "Informer",
+          "texte": "La journée a lieu dans trois semaines. Les familles ne savent encore rien, et la ludothèque attend une confirmation.",
+          "question": "Comment prépares-tu l’information ?",
+          "indice": "Qui doit savoir quoi ? Et par quel moyen l’information arrivera à coup sûr ?",
+          "aRetenir": "Préparer une information claire, la faire valider par la direction, puis vérifier qu’elle a bien été reçue. Avec un partenaire, on précise par écrit qui fait quoi, et quand.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Avec les enfants, je prépare un mot aux familles et un message à la ludothèque, que la directrice valide.",
+              "qualite": "juste",
+              "retour": "Tu prépares une information claire pour les familles et le partenaire. L’équipe vérifie qu’elle a bien été reçue.",
+              "consequence": "Le mot donne la date, les horaires, les jeux, les affaires à prévoir (tenue de rechange, serviette, casquette) et le contact de l’équipe. La ludothèque confirme par écrit le matériel prêté et l’heure de livraison.",
+              "refs": [
+                "AEPA C1.2.2",
+                "AEPA C1.3.1",
+                "AEPA C1.3.2"
+              ],
+              "gain": "communication",
+              "suite": "suite_3a"
+            },
+            {
+              "id": "b",
+              "texte": "Je préviens les parents à l’heure du départ, un par un, et j’appelle la ludothèque pour lui confirmer la date de la journée.",
+              "qualite": "partiel",
+              "retour": "Le contact direct est utile. Mais tous les parents ne viennent pas chercher leur enfant, et un appel ne laisse aucune trace écrite.",
+              "consequence": "Trois familles n’ont pas l’information. Mme Benali te demande un mot écrit, validé par elle, et un mail de confirmation à la ludothèque.",
+              "refs": [
+                "AEPA C1.2.2",
+                "AEPA C1.3.1",
+                "AEPA C1.3.2"
+              ],
+              "suite": "suite_3b"
+            },
+            {
+              "id": "c",
+              "texte": "Je demande aux enfants du conseil de prévenir leurs parents eux-mêmes : c’est leur projet, ils en parleront mieux que nous.",
+              "qualite": "a-revoir",
+              "retour": "C’est leur projet, mais informer les familles reste le rôle de l’équipe. Rien ne garantit que l’information arrive, ni qu’elle soit complète.",
+              "consequence": "En vérifiant les préparatifs, Mme Benali découvre que plusieurs familles n’ont pas été informées. Elle fait envoyer un mot et contacte la ludothèque.",
+              "refs": [
+                "AEPA C1.2.2",
+                "AEPA C1.3.1",
+                "AEPA C1.3.2"
+              ],
+              "suite": "suite_3b"
+            }
+          ]
+        },
+        "suite_3a": {
+          "type": "scene",
+          "titre": "Jour J",
+          "quand": "Le dernier mercredi de juin",
+          "texte": "Il fait chaud. Les enfants ont leurs affaires, et la ludothèque a livré le matériel à 9 h. Sous la surveillance de l’équipe, les enfants jouent avec des éponges et des arrosoirs, sans bassin ni eau qui stagne. On évite les sols glissants et on ne court pas près de l’eau. Les jeux ont lieu à l’ombre, aux heures les moins chaudes, avec des pauses au frais. L’équipe fait boire les enfants régulièrement. Si la chaleur devient trop forte, la directrice adapte ou arrête les jeux.",
+          "suite": "d4"
+        },
+        "suite_3b": {
+          "type": "scene",
+          "titre": "Jour J",
+          "quand": "Le dernier mercredi de juin",
+          "texte": "Après quelques rattrapages, tout est prêt. Il fait chaud. Sous la surveillance de l’équipe : jeux d’éponges et d’arrosoirs, sans bassin ni eau qui stagne, sols glissants évités, jeux à l’ombre, pauses au frais, et on boit régulièrement. Si la chaleur devient trop forte, la directrice adapte ou arrête les jeux.",
+          "suite": "d4"
+        },
+        "d4": {
+          "type": "decision",
+          "titre": "Évaluer avec eux",
+          "texte": "16 h 30. Avant l’arrivée des parents, tu réunis le conseil d’enfants. Malik te rappelle ton objectif de départ : que chaque enfant participe au choix du projet.",
+          "question": "Comment fais-tu le bilan ?",
+          "indice": "C’était leur projet. Leur avis compte, et tes objectifs aussi.",
+          "aRetenir": "Évaluer avec les enfants : vérifier ton objectif, ici la participation de chacun au choix, et recueillir leur avis avec un outil adapté à leur âge. Participer et être content, ce sont deux choses différentes.",
+          "choix": [
+            {
+              "id": "a",
+              "texte": "Je demande à chacun s’il a pu proposer une idée et voter, puis ce qu’il a pensé de la journée.",
+              "qualite": "juste",
+              "retour": "Tu évalues à la fois la participation des enfants au projet et leur satisfaction. Ce sont deux choses différentes.",
+              "consequence": "Les enfants répondent avec des pictogrammes ou quelques mots, sans être obligés de parler devant le groupe. Inaya montre le grand sourire : « C’est moi qui ai eu l’idée des éponges ! » Tu compares leurs réponses à tes observations du conseil.",
+              "refs": [
+                "AEPA C1.2.3",
+                "AEPA C3.2.3"
+              ],
+              "gain": "evaluation",
+              "suite": "fin_a"
+            },
+            {
+              "id": "b",
+              "texte": "J’écris mon bilan ce soir, à partir de ce que j’ai observé : qui a joué, combien de temps, et les petits incidents de la journée.",
+              "qualite": "partiel",
+              "retour": "Tes observations sont utiles. Mais c’était leur projet : il manque l’avis des enfants, et le lien avec tes objectifs.",
+              "consequence": "Malik te propose de réunir le conseil mercredi prochain, pour recueillir l’avis de chaque enfant.",
+              "refs": [
+                "AEPA C1.2.3",
+                "AEPA C3.2.3"
+              ],
+              "suite": "fin_b"
+            },
+            {
+              "id": "c",
+              "texte": "Je demande au groupe qui a aimé la journée. Toutes les mains se lèvent : le projet est donc une réussite.",
+              "qualite": "a-revoir",
+              "retour": "Un vote à main levée ne dit pas grand-chose : on suit souvent les autres. Et tes objectifs ne sont pas regardés.",
+              "consequence": "Malik te demande : « Et Inaya, elle a participé au choix ? » Vous reprenez avec un outil où chacun donne son avis.",
+              "refs": [
+                "AEPA C1.2.3",
+                "AEPA C3.2.3"
+              ],
+              "suite": "fin_b"
+            }
+          ]
+        },
+        "fin_a": {
+          "type": "fin",
+          "icone": "💦",
+          "titre": "Le prochain conseil",
+          "texte": "À 17 h, tu rédiges avec Malik un court bilan et des pistes pour le prochain conseil. En septembre, les enfants arrivent avec des idées déjà dessinées. Inaya lève la main la première. Le conseil d’enfants est vraiment devenu le leur."
+        },
+        "fin_b": {
+          "type": "fin",
+          "icone": "🤝",
+          "titre": "Malik te guide",
+          "texte": "La journée a eu lieu. Avec Malik, tu commences le bilan : vous le compléterez avec l’avis de chaque enfant. Il reprend avec toi ce qui fait un projet participatif : donner la parole à tous, chercher le possible avec eux, informer par écrit, évaluer avec eux."
+        }
+      },
+      "aRetenir": "Donner à chacun un moyen de s’exprimer → expliquer les contraintes et chercher le possible avec les enfants → informer par écrit les familles et le partenaire → évaluer avec eux, à partir des objectifs."
+    }
+  ]
+}
